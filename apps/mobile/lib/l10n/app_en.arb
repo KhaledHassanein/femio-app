@@ -1,0 +1,3496 @@
+{
+  "@@locale": "en",
+  "appTitle": "femio",
+  "welcomeTitle": "Your cycle, your plans, your pregnancy.",
+  "welcomeBody": "Your records stay on this phone. No account, and femio never sees them.",
+  "welcomeTagline": "AI-assisted women's health & wellness",
+  "@welcomeTagline": {
+    "description": "Positioning line on the welcome screen (ADR-078 section 8). Must match the website hero eyebrow word for word."
+  },
+  "language": "Language",
+  "getStarted": "Get started",
+  "continueLabel": "Continue",
+  "back": "Back",
+  "notSure": "Not sure",
+  "goalTitle": "What brings you to femio?",
+  "goalSub": "You can change this any time.",
+  "goalPeriod": "Track my period",
+  "goalPeriodDesc": "A range for when it's coming, and what's usual for you.",
+  "goalTtc": "Get pregnant",
+  "goalTtcDesc": "Your fertile window and likely ovulation.",
+  "goalPregnant": "I'm pregnant",
+  "goalPregnantDesc": "Week by week, and your due date.",
+  "goalMenopause": "Perimenopause & menopause",
+  "goalMenopauseDesc": "Changing cycles and symptoms.",
+  "birthYearTitle": "What year were you born?",
+  "birthYearSub": "Cycles change with age, so this shapes what femio expects. It also helps check that you are 18 or over. Only the year.",
+  "under18Title": "The tracker is for adults, for now",
+  "under18Body": "femio's tracker is for women aged 18 and over in this first version. Every guide on femioapp.com is open to you, with no account.",
+  "eighteenTitle": "Has your 18th birthday passed?",
+  "eighteenSub": "One quick check: the tracker is for women aged 18 and over. Nothing here is saved.",
+  "yesLabel": "Yes",
+  "noNotYetLabel": "No, not yet",
+  "lastPeriodTitle": "When did your last period start?",
+  "lastPeriodSub": "The first day of bleeding.",
+  "dontRemember": "I don't remember",
+  "periodLengthTitle": "How many days does your period usually last?",
+  "cycleLengthTitle": "How long is your cycle usually?",
+  "cycleLengthSub": "From the first day of one period to the first day of the next.",
+  "irregular": "My cycles are irregular",
+  "daysValue": "{count, plural, =1{1 day} other{{count} days}}",
+  "tryingTitle": "How long have you been trying?",
+  "tryingJustStarted": "Just starting",
+  "tryingUnder6": "Under 6 months",
+  "trying6to12": "6 to 12 months",
+  "tryingOver12": "Over a year",
+  "dueMethodTitle": "How should we work out your due date?",
+  "dueMethodKnown": "I know my due date",
+  "dueMethodLmp": "First day of my last period",
+  "dueMethodConception": "Conception date",
+  "dueMethodIvf3": "IVF transfer (day-3 embryo)",
+  "dueMethodIvf5": "IVF transfer (day-5 embryo)",
+  "dueMethodBorn": "I've had my baby",
+  "dueDateTitle": "What is your due date?",
+  "conceptionTitle": "When did you conceive?",
+  "transferTitle": "When was your embryo transfer?",
+  "birthDateTitle": "When was your baby born?",
+  "implausibleDue": "That date doesn't look like a current pregnancy. Please check it.",
+  "menoLastTitle": "When was your last period?",
+  "menoOverYear": "Over a year ago",
+  "predictionPeriodTitle": "Your next period",
+  "predictionFertileTitle": "Your fertile window",
+  "predictionOvulation": "Likely ovulation around {date}",
+  "predictionNextPeriod": "Next period around {range}",
+  "rangeValue": "{start} – {end}",
+  "confidenceLow": "Low confidence: it sharpens as you log your periods",
+  "confidenceMedium": "Medium confidence",
+  "confidenceHigh": "High confidence",
+  "basisStated": "Based on the cycle length you told us",
+  "irregularNote": "Your cycles vary, so femio shows a wider range and never counts days late.",
+  "noPredictionTitle": "Log your next period",
+  "noPredictionBody": "When your period starts, log it and femio will predict the next one.",
+  "pregnancyWeek": "Week {weeks}, day {days}",
+  "trimesterLabel": "Trimester {n}",
+  "dueDateLabel": "Due date around {date}",
+  "postpartumWeeks": "{weeks, plural, =0{Your baby is less than a week old} =1{1 week since your baby was born} other{{weeks} weeks since your baby was born}}",
+  "menoMonths": "{months, plural, =0{Your last period was less than a month ago} =1{1 month since your last period} other{{months} months since your last period}}",
+  "menoUnknown": "Log any bleeding or symptoms and femio keeps the record for your clinician.",
+  "menoNoDate": "No last period recorded yet",
+  "awarenessNote": "Estimates for awareness and planning, not a way to avoid pregnancy.",
+  "seeClinicianTtc": "Trying for over a year (or six months if you are 35 or older) is a good time to talk to a clinician.",
+  "privacyLine": "Stored on this phone only.",
+  "logPeriodToday": "My period started today",
+  "loggedToday": "Logged. Your prediction is updated.",
+  "startOver": "Start again",
+  "todayTitle": "Today",
+  "@daysValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@predictionOvulation": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@predictionNextPeriod": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "@rangeValue": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "@pregnancyWeek": {
+    "placeholders": {
+      "weeks": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "@trimesterLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@dueDateLabel": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@postpartumWeeks": {
+    "placeholders": {
+      "weeks": {
+        "type": "int"
+      }
+    }
+  },
+  "@menoMonths": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "logHappy": "Happy",
+  "logCalm": "Calm",
+  "logAnxious": "Anxious",
+  "logIrritable": "Irritable",
+  "logSad": "Sad",
+  "logMoodSwings": "Mood swings",
+  "logLowMotivation": "Low motivation",
+  "logTearfulness": "Tearfulness",
+  "logPanicFeelings": "Sudden panicky feelings",
+  "logCramps": "Cramps",
+  "logHeadache": "Headache",
+  "logBloating": "Bloating",
+  "logBreastTenderness": "Breast tenderness",
+  "logBackache": "Backache",
+  "logJointPain": "Joint pain",
+  "logMusclePain": "Muscle aches",
+  "logNausea": "Nausea",
+  "logConstipation": "Constipation",
+  "logDiarrhea": "Diarrhoea",
+  "logFatigue": "Fatigue",
+  "logAcne": "Acne",
+  "logHotFlashes": "Hot flushes",
+  "logNightSweats": "Night sweats",
+  "logSpotting": "Spotting",
+  "logHeartFlutters": "Heart fluttering or racing",
+  "logWeightChange": "A change in weight",
+  "logCravings": "Cravings",
+  "logInsomnia": "Trouble sleeping",
+  "logDizziness": "Dizziness",
+  "logBrainFog": "Brain fog",
+  "logLibidoUp": "Higher sex drive",
+  "logLibidoDown": "Lower sex drive",
+  "logVaginalDryness": "Vaginal dryness",
+  "logPainDuringSex": "Pain during sex",
+  "logBladderUrgency": "Needing to pee urgently or often",
+  "logBladderLeaks": "Leaking urine",
+  "logHairThinning": "Hair thinning",
+  "logDryItchySkin": "Dry or itchy skin",
+  "logBrittleNails": "Brittle nails",
+  "logGumSoreness": "Sore or bleeding gums",
+  "logBurningMouth": "Burning or tingling mouth",
+  "logTingling": "Tingling in hands or feet",
+  "logElectricShocks": "Brief electric-shock sensations",
+  "logBodyOdourChange": "A change in body odour",
+  "logTinnitus": "Ringing in the ears",
+  "logDry": "Dry",
+  "logSticky": "Sticky",
+  "logCreamy": "Creamy",
+  "logWatery": "Watery",
+  "logEggWhite": "Egg white",
+  "logIntercourse": "Intercourse",
+  "flowSpotting": "Spotting",
+  "flowLight": "Light",
+  "flowMedium": "Medium",
+  "flowHeavy": "Heavy",
+  "flowLabel": "Flow",
+  "navToday": "Today",
+  "navCalendar": "Calendar",
+  "navLog": "Log",
+  "calendarTitle": "Calendar",
+  "legendPeriod": "Period",
+  "legendSpotting": "Spotting",
+  "legendPredicted": "Period may start",
+  "legendFertile": "Fertile window",
+  "legendOvulation": "Likely ovulation",
+  "legendLogged": "Something logged",
+  "calendarHint": "Tap a day to log it. Your period days are filled in, including the days of your usual length; predicted periods are outlined and the fertile window is shaded.",
+  "logTitle": "Log",
+  "sectionPeriod": "Period",
+  "flowNone": "None",
+  "sectionMood": "Mood",
+  "sectionSymptoms": "Symptoms",
+  "symptomOther": "Other",
+  "@symptomOther": {
+    "description": "Log screen: chip that opens a field for a symptom in her own words."
+  },
+  "symptomOtherHint": "Another symptom, in your words",
+  "@symptomOtherHint": {
+    "description": "Hint in the Other symptom field."
+  },
+  "symptomsShowAll": "Show all symptoms",
+  "@symptomsShowAll": {
+    "description": "Log screen: unfolds the full symptom list."
+  },
+  "symptomsShowFewer": "Show fewer",
+  "@symptomsShowFewer": {
+    "description": "Log screen: folds the symptom list back."
+  },
+  "sectionDischarge": "Discharge",
+  "sectionMore": "More",
+  "previousDay": "Previous day",
+  "nextDay": "Next day",
+  "logSavedNote": "Saved on this phone as you tap.",
+  "logSymptomsButton": "Log how you feel",
+  "loggedTodayCount": "{count, plural, =0{Nothing logged today} =1{1 thing logged today} other{{count} things logged today}}",
+  "@loggedTodayCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sectionOvulationTest": "Ovulation test",
+  "sectionTemperature": "Waking temperature",
+  "temperatureHint": "Taken before getting up, in °C or °F",
+  "temperatureSave": "Save",
+  "temperatureClear": "Clear",
+  "testTimingTitle": "When to test",
+  "testTimingBody": "If your period hasn't started by {date}, a home pregnancy test is most reliable from that day.",
+  "@testTimingBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "opkNegative": "Negative",
+  "opkLow": "Low",
+  "opkHigh": "High",
+  "opkPeak": "Peak",
+  "opkPositive": "Positive",
+  "bbtChartHeading": "Your temperatures",
+  "bbtChartNeedData": "Log three waking temperatures and your chart appears here. Fewer than that is a dot, not a pattern.",
+  "bbtChartNote": "These are your readings, drawn as they are. femio does not mark a shift or name a day — what a chart means is a conversation for you and your clinician.",
+  "invalidBbt": "That does not look like a thermometer reading. Check the number and try again.",
+  "testTimingGeneral": "Most home tests work from the first day of a missed period. Testing earlier can give a negative result even if you are pregnant.",
+  "testTimingUnknown": "If you do not know when your period is due, test at least 21 days after you last had unprotected sex.",
+  "testTimingSource": "Source: NHS, Doing a pregnancy test.",
+  "pregDaysToGo": "{days, plural, one {{days} day to go} other {{days} days to go}}",
+  "@pregDaysToGo": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "pregOverdue": "{days, plural, one {{days} day past your due date} other {{days} days past your due date}}",
+  "@pregOverdue": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "pregTermFrom": "Term from {date}",
+  "@pregTermFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "pregEstimateNote": "These dates are estimates based on the due date you entered. Your clinician may adjust it after a scan.",
+  "pregRedFlagsHeading": "Some symptoms need urgent care",
+  "pregRedFlagsBody": "Seek care now if you have a severe headache, changes in your vision, dizziness or fainting, a fever of 38°C or higher, swelling of the face or hands, difficulty breathing, chest pain or a fast-beating heart, severe nausea and vomiting, pain in the upper abdomen or severe belly pain that doesn't go away, vaginal bleeding or fluid leaking, swelling, redness or pain in a leg or arm, overwhelming tiredness, thoughts of harming yourself or your baby, or if your baby's movements have slowed down, stopped or changed. Contact your maternity unit or local emergency services. If you cannot reach them, go to the nearest emergency department.",
+  "pregRedFlagsMore": "See the full list and its sources",
+  "redFlagsListHeading": "Seek care now for any of these",
+  "redFlagHeadache": "A severe headache",
+  "redFlagVision": "Changes in your vision",
+  "redFlagUpperAbdomen": "Pain in the upper abdomen",
+  "redFlagSwelling": "Swelling of the face or hands",
+  "redFlagBreathing": "Difficulty breathing",
+  "redFlagBleeding": "Vaginal bleeding",
+  "redFlagMovements": "Your baby's movements slowing down, stopping or changing",
+  "redFlagDizziness": "Dizziness or fainting",
+  "redFlagFever": "A fever of 38°C or higher",
+  "redFlagChestPain": "Chest pain or a fast-beating heart",
+  "redFlagNausea": "Severe nausea and vomiting",
+  "redFlagBellyPain": "Severe belly pain that doesn't go away",
+  "redFlagFluid": "Fluid leaking from your vagina",
+  "redFlagLimb": "Swelling, redness or pain in a leg or arm",
+  "redFlagTiredness": "Overwhelming tiredness",
+  "redFlagHarmThoughts": "Thoughts of harming yourself or your baby",
+  "contractionsHeading": "Contraction timer",
+  "contractionsIntro": "Press start when one begins and stop when it eases. femio keeps the times so you have them when you call.",
+  "contractionsStart": "Start a contraction",
+  "contractionsStop": "It has eased",
+  "contractionsRunning": "Timing now",
+  "contractionsContactHeading": "Call your maternity unit whenever you need to",
+  "contractionsContactBody": "You do not need to reach a certain number first. Call if you are worried, if your waters break, if there is bleeding, or if the baby is moving less than usual.",
+  "contractionsSummaryHeading": "{count, plural, one {Your last contraction} other {Your last {count} contractions}}",
+  "@contractionsSummaryHeading": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "contractionsSummaryDuration": "Lasting about {value}",
+  "@contractionsSummaryDuration": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "contractionsSummaryInterval": "About {value} apart, start to start",
+  "@contractionsSummaryInterval": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "contractionsSummaryNote": "These are your times, as recorded. femio does not decide what they mean — read them out to your midwife or maternity unit, who can.",
+  "movementsHeading": "Movement log",
+  "movementsIntro": "There is no normal number of movements. What matters is a change from your baby's usual pattern, so this records what you feel and shows you your own pattern over time.",
+  "movementsUrgentHeading": "If movements are less than usual",
+  "movementsUrgentBody": "Contact your maternity team now. Do not wait for this session to finish, and do not wait until tomorrow.",
+  "movementsStart": "Start a session",
+  "movementsStartBody": "Get comfortable, then start. Tap each time you feel a movement.",
+  "movementsTap": "I felt a movement",
+  "movementsCounted": "{count, plural, one {{count} movement recorded} other {{count} movements recorded}}",
+  "@movementsCounted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "movementsFinish": "Finish and save",
+  "movementsFinishNote": "You can stop any time. The session saves either way.",
+  "movementsRecentHeading": "Your recent sessions",
+  "movementsSessionSummary": "{count, plural, one {{count} movement} other {{count} movements}} · about {minutes} min apart",
+  "@movementsSessionSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "movementsUnfinished": "Not finished",
+  "movementsSlowerHeading": "Movements were further apart than usual for you",
+  "movementsSlowerBody": "This is a change from your own recent sessions. What it means is for your maternity team to say, so contact them and let someone check.",
+  "movementsNeedMore": "After {count} sessions you will be able to compare with your own pattern.",
+  "@movementsNeedMore": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "pregnancyToolsTitle": "Pregnancy tools",
+  "contractionsClear": "Clear these times",
+  "contractionsCleared": "Times cleared",
+  "contractionLength": "Length",
+  "contractionApart": "Apart",
+  "apptTitle": "Appointments",
+  "apptAdd": "Add an appointment",
+  "apptCancel": "Cancel",
+  "apptSave": "Save appointment",
+  "apptUntitled": "Appointment",
+  "apptNoDate": "No date yet",
+  "apptToday": "Today",
+  "apptInDays": "{days, plural, one {Tomorrow} other {In {days} days}}",
+  "@apptInDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "apptPrepHeading": "What you wanted to ask",
+  "apptUpcoming": "Coming up",
+  "apptPast": "Past",
+  "apptNoResultsNote": "femio keeps when it is, who it is with, and what you wanted to ask. It does not keep what was found — that belongs with your clinician, in your notes.",
+  "apptEmptyHeading": "Nothing here yet",
+  "apptEmptyBody": "Add an appointment and femio will hold the questions you meant to ask, which is the part people forget in the room.",
+  "apptAwaitingHeading": "Still waiting to hear?",
+  "apptAwaitingBody": "{count, plural, one {You were expecting a result back by now for one of these.} other {You were expecting results back by now for {count} of these.}} It may be worth asking — results run late for all sorts of ordinary reasons.",
+  "@apptAwaitingBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "apptFormType": "Type of appointment",
+  "apptFormTypePlaceholder": "Scan, blood test, check-up…",
+  "apptFormClinician": "Who with",
+  "apptFormWhen": "When",
+  "apptFormResultsDue": "Told to expect results by",
+  "apptFormResultsDueHint": "Optional. femio will remind you to ask if the date passes — it never records what the result was.",
+  "apptFormPrep": "Questions you want to ask",
+  "apptFormPrepPlaceholder": "One per line",
+  "apptPrepCount": "{count, plural, one {{count} question saved} other {{count} questions saved}}",
+  "@apptPrepCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "weightHeading": "Weight",
+  "weightIntro": "Add a reading whenever you like. femio draws them and keeps the numbers for your notes.",
+  "weightValue": "Weight",
+  "weightSave": "Save",
+  "weightInvalid": "That does not look like a scale reading. Check the number and try again.",
+  "weightNeedData": "Add a second reading and your chart appears here.",
+  "weightChange": "{value} {unit} since your first entry",
+  "@weightChange": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "weightNote": "Your readings, drawn as they are. femio does not show a target range or say whether a change is expected — what a pattern means is for you and your midwife or doctor.",
+  "weightDate": "Measured on",
+  "weightUnitKg": "kg",
+  "weightUnitLb": "lb",
+  "apptDelete": "Delete",
+  "apptEdit": "Edit",
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "settingsDates": "Dates",
+  "settingsHijri": "Show Hijri dates",
+  "settingsHijriNote": "Beside each Gregorian date. Umm al-Qura calendar; can differ by a day from local announcements.",
+  "settingsPrivacy": "Privacy",
+  "settingsLock": "App lock",
+  "settingsLockNote": "Ask for a PIN when femio opens and after a minute away.",
+  "settingsHideScreen": "Hide femio in screenshots and recent apps",
+  "settingsHideScreenNote": "Blocks screenshots and screen recording of femio and blanks its picture in recent apps. Turn it off to take a screenshot for your clinician.",
+  "settingsHideScreenLocked": "Always on while your PIN is set.",
+  "setPin": "Choose a PIN of 4 to 8 digits",
+  "changePin": "Change PIN",
+  "enterPin": "PIN",
+  "enterPinAgain": "Enter the PIN again",
+  "enterCurrentPin": "Enter your current PIN",
+  "pinMismatch": "The two PINs did not match. Try again.",
+  "wrongPin": "That PIN is not right.",
+  "pinWaitSeconds": "{count, plural, one {Too many tries. Try again in {count} second.} other {Too many tries. Try again in {count} seconds.}}",
+  "@pinWaitSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pinWaitMinutes": "{count, plural, one {Too many tries. Try again in {count} minute.} other {Too many tries. Try again in {count} minutes.}}",
+  "@pinWaitMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lockTitle": "Welcome back",
+  "lockHint": "Enter your PIN to open your records.",
+  "forgotPin": "Forgot your PIN? There is no way to recover it: femio has no account. Delete everything from this phone and start again, or restore a backup file.",
+  "backupSection": "Backup",
+  "exportBackup": "Save a backup file",
+  "importBackup": "Restore from a backup file",
+  "backupPassphrase": "Passphrase",
+  "backupPassphraseAgain": "Passphrase again",
+  "backupPassphraseHint": "Choose a passphrase you will remember. The file opens only with it, and nobody can reset it.",
+  "backupPassphraseShort": "Use at least {count} characters.",
+  "@backupPassphraseShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupPassphraseMismatch": "The two passphrases did not match.",
+  "backupWorking": "Working on your backup file. This can take a few seconds.",
+  "backupSaved": "Backup saved.",
+  "backupImported": "Your records were restored.",
+  "backupWrongPassphrase": "That passphrase does not open this file.",
+  "backupNotFemio": "That is not a femio backup file.",
+  "backupUnreadable": "This backup was made by a newer femio and cannot be read here. Update the app and try again.",
+  "backupHonesty": "Your records live only on this phone. If you lose or reset the phone, they are gone unless you have saved a backup file. We cannot recover them for you.",
+  "aboutSection": "About",
+  "wellnessDisclaimer": "femio is a wellness and education tool for tracking your own health. It is not a medical device and does not replace your clinician.",
+  "predictionNote": "Predictions are estimates, not guarantees, and must not be relied on to avoid pregnancy.",
+  "firstRunStorageNotice": "Your records stay on this phone. femio has no account and no server, and cannot see what you enter. Its AI runs on this phone; the cloud is used only if you switch on Cloud boost.",
+  "firstRunStorageTitle": "Private by design",
+  "dismiss": "Got it",
+  "deleteEverything": "Delete everything on this phone",
+  "deleteConfirmTitle": "Delete everything on this phone?",
+  "deleteConfirmBody": "This removes all your records and settings from femio on this phone. It cannot be undone, and we cannot restore it. Backup files you saved elsewhere are not deleted.",
+  "deleteConfirmAction": "Delete everything",
+  "deleteConfirmCancel": "Keep my records",
+  "deleteConfirmAck": "I understand that this erases my records from this phone for good. femio keeps no copy anywhere, so they cannot be recovered.",
+  "corruptTitle": "Your records could not be opened",
+  "corruptBody": "The file on this phone is damaged or was written by a different femio. It has been kept aside, not deleted. Restore a backup file if you have one, or start again.",
+  "settingsReminders": "Reminders",
+  "reminderLog": "Log reminder",
+  "reminderLogNote": "A daily nudge at the time you choose. It skips a day you have already logged.",
+  "reminderLogTime": "Reminder time",
+  "reminderPeriod": "Period expected",
+  "reminderPeriodNote": "One notification the day before your expected window opens. Only when your cycles are regular enough to estimate.",
+  "remindersPrivacyNote": "A reminder only says \"femio: Open the app\", unless you write your own words for a medicine reminder. Nothing else about your health appears on your lock screen.",
+  "remindersTimingNote": "Reminders can arrive a few minutes late, and some phones hold them back to save battery.",
+  "reminderPermissionDenied": "Notifications are turned off for femio. You can allow them in your phone's settings.",
+  "reminderTitle": "femio",
+  "reminderBody": "Open the app",
+  "reminderChannelName": "Reminders",
+  "reminderChannelDescription": "Reminders you turned on in femio. They say only \"Open the app\", unless you wrote your own words for a medicine reminder.",
+  "reminderAppointment": "Appointment reminder",
+  "reminderAppointmentNote": "One notification the day before an appointment you saved with a date.",
+  "notifConsentTitle": "Notifications, only if you want them",
+  "notifConsentIntro": "femio can nudge you on this phone. Choose what you would like to receive. Nothing is switched on until you allow it.",
+  "notifConsentNeutral": "Every notification says only \"femio\" and \"Open the app\", unless you write your own words for a medicine reminder. No other health words appear on your lock screen.",
+  "notifConsentLocal": "Notifications are scheduled on your phone itself. Nothing is sent anywhere, and femio has no account or server to send them from.",
+  "notifKindMedicine": "Medicine reminder",
+  "notifKindDigest": "Weekly digest",
+  "notifComingSoon": "Coming in an update",
+  "notifConsentAllow": "Allow notifications",
+  "notifConsentNotNow": "Not now",
+  "notifConsentPickOne": "Switch on at least one kind to continue.",
+  "notifConsentDeniedTitle": "Notifications are off on this phone",
+  "notifConsentDeniedBody": "Your phone did not allow notifications, so femio has scheduled nothing. To change this, open your phone's Settings, then Apps, femio, Notifications, and allow them. Then come back to Reminders in femio's Settings.",
+  "notifOpenSettings": "Open settings",
+  "@notifOpenSettings": {
+    "description": "Button that opens the phone's notification settings for femio after notifications were refused."
+  },
+  "calendarDayLabel": "{gregorian}, {hijri}",
+  "@calendarDayLabel": {
+    "description": "Accessible label of a calendar day when Hijri dates are shown: the Gregorian date, then the Hijri date.",
+    "placeholders": {
+      "gregorian": {
+        "type": "String"
+      },
+      "hijri": {
+        "type": "String"
+      }
+    }
+  },
+  "navLearn": "Learn",
+  "learnTitle": "Learn",
+  "learnSub": "Cited guides, in plain words. Trying to conceive and pregnancy first.",
+  "learnSearchHint": "Search the guides",
+  "learnNoResults": "No guide matches that yet.",
+  "learnReviewedBy": "Reviewed by {name}",
+  "@learnReviewedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "learnReviewedOn": "Reviewed by {name} · {date}",
+  "@learnReviewedOn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "learnReviewPending": "Editorially checked · clinician review pending",
+  "learnEnglishOnly": "In English",
+  "learnEnglishOnlyBody": "This guide is not translated yet, so it is shown in English.",
+  "learnSeekCareNow": "Seek care now",
+  "learnSources": "Sources",
+  "learnLinkCopied": "Link copied. Paste it in your browser.",
+  "noConfidentWindowTitle": "No confident window this cycle",
+  "noConfidentWindowBody": "Your cycles vary too much to name fertile days from one date. Logging your periods, ovulation tests and waking temperature helps you tell afterwards whether you ovulated.",
+  "seeClinicianIrregular": "Because your cycles are irregular, it is reasonable to talk to a clinician now rather than wait a year.",
+  "helpNowLauncher": "Need help now?",
+  "helpNowDialogTitle": "Need help now?",
+  "helpNowImmediateHeading": "If you may be in danger",
+  "helpNowImmediateLead": "If you may act on thoughts of harming yourself or someone else, or you are in immediate danger, contact the emergency services available where you are now or go to the nearest emergency department.",
+  "helpNowStayWithSomeone": "If you can, stay with someone you trust while you get help.",
+  "helpNowWorriedHeading": "If you are worried about someone else",
+  "helpNowWorriedBody": "If you think the person is in immediate danger, do not leave them alone if it is safe for you to stay. Contact the emergency services available where they are, a crisis service, a health worker, or a trusted family member.",
+  "helpNowCountry_egypt": "Egypt",
+  "helpNowCountry_saudi": "Saudi Arabia",
+  "helpNowCountry_uae": "United Arab Emirates",
+  "helpNowCountry_qatar": "Qatar",
+  "helpNowCountry_kuwait": "Kuwait",
+  "helpNowCountry_bahrain": "Bahrain",
+  "helpNowCountry_oman": "Oman",
+  "helpNowCountry_jordan": "Jordan",
+  "helpNowCountry_lebanon": "Lebanon",
+  "helpNowCountry_morocco": "Morocco",
+  "helpNowCountry_uk": "United Kingdom",
+  "helpNowCountry_france": "France",
+  "helpNowCountry_spain": "Spain",
+  "helpNowCountry_usa": "United States",
+  "helpNowCountry_canada": "Canada",
+  "helpNowCountry_mexico": "Mexico",
+  "helpNowNumber_eg_ambulance": "Ambulance (Egyptian Ambulance Organization)",
+  "helpNowNumber_eg_mental_health": "Mental health hotline (Ministry of Health, mental health secretariat)",
+  "helpNowNumber_eg_ncw": "Women’s complaints office (National Council for Women)",
+  "helpNowNumber_sa_srca": "Ambulance (Saudi Red Crescent Authority)",
+  "helpNowNumber_sa_moh": "Ministry of Health call centre",
+  "helpNowNumber_sa_moh_mental": "Psychological consultations (Ministry of Health)",
+  "helpNowNumber_sa_hrsd": "Family-violence reports centre (Ministry of Human Resources and Social Development)",
+  "helpNowNumber_ae_ambulance": "Ambulance",
+  "helpNowNumber_qa_emergency": "Emergency services (ambulance, police, civil defence)",
+  "helpNowNumber_qa_mental": "National mental health helpline, option 4 (Hamad Medical Corporation)",
+  "helpNowNumber_kw_emergency": "Emergency services (Ministry of Interior)",
+  "helpNowNumber_bh_emergency": "Emergency services",
+  "helpNowNumber_om_emergency": "Emergency services (Royal Oman Police)",
+  "helpNowNumber_om_dv": "Domestic violence line (listed by the Government of Oman)",
+  "helpNowNumber_jo_emergency": "Emergency services (Public Security Directorate)",
+  "helpNowNumber_jo_ambulance": "Ambulance (Civil Defence)",
+  "helpNowNumber_jo_family": "Family Protection and Juvenile Department",
+  "helpNowNumber_lb_redcross": "Ambulance (Lebanese Red Cross)",
+  "helpNowNumber_lb_lifeline": "Emotional support lifeline (listed by the Ministry of Public Health)",
+  "helpNowNumber_ma_samu": "Medical emergencies, SAMU (Ministry of Health)",
+  "helpNowNumber_ma_police": "Police",
+  "helpNowNumber_gb_999": "Emergency services",
+  "helpNowNumber_gb_111": "NHS 111, mental health option",
+  "helpNowNumber_gb_refuge": "National domestic abuse helpline (Refuge)",
+  "helpNowNumber_fr_samu": "Medical emergencies, SAMU",
+  "helpNowNumber_fr_3114": "National suicide prevention number",
+  "helpNowNumber_fr_3919": "Violences Femmes Info",
+  "helpNowNumber_es_112": "Emergency services",
+  "helpNowNumber_es_024": "Suicidal behaviour helpline (Ministry of Health)",
+  "helpNowNumber_es_016": "Gender violence information line, 016 (Ministry of Equality)",
+  "helpNowNumber_us_911": "Emergency services",
+  "helpNowNumber_us_988": "Suicide and Crisis Lifeline",
+  "helpNowNumber_us_ndvh": "National Domestic Violence Hotline",
+  "helpNowNumber_ca_911": "Emergency services",
+  "helpNowNumber_ca_988": "Suicide Crisis Helpline",
+  "helpNowNumber_mx_911": "Emergency services",
+  "helpNowNumber_mx_vida": "Línea de la Vida (National Mental Health Commission)",
+  "helpNowCountryPrompt": "Pick a country to see its numbers",
+  "helpNowEmergency": "Emergency services",
+  "helpNowSupport": "Support lines",
+  "helpNowSource": "Source",
+  "helpNowCall": "Call",
+  "redFlagsReadGuide": "Read the pregnancy warning signs",
+  "plusProbeTitle": "femio Plus · billing check (test builds only)",
+  "plusProbeSubtitle": "Tap to ask Google Play whether billing is reachable on this phone. Nothing is bought.",
+  "plusProbeRunning": "Asking Google Play…",
+  "plusProbeAvailable": "Play Billing reachable: yes",
+  "plusProbeUnavailable": "Play Billing reachable: no (no Play Store on this device, or not signed in)",
+  "plusProbeProductFound": "Product femio_plus found in Play Console",
+  "plusProbeProductMissing": "Product femio_plus not found yet (expected until it is created in Play Console)",
+  "assistantPrivateNote": "This runs on your phone. femio does not send your words anywhere.",
+  "assistantModelNote": "Gemini Nano, the AI on your phone, helped with this.",
+  "sayItButton": "Say it in your words",
+  "sayItTitle": "How are you feeling?",
+  "sayItHint": "For example: bad cramps, light bleeding and so tired",
+  "sayItAction": "Turn into log entries",
+  "sayItNothing": "femio found nothing to log in that. Try other words, or tap the symptoms on the Log screen.",
+  "sayItFound": "femio found these. Untick anything that is wrong.",
+  "sayItAdd": "Add to this day's log",
+  "sayItAdded": "Added to your log.",
+  "sayItDictationHint": "Tap the mic to speak. Your words become text on this phone; nothing is recorded or sent.",
+  "micStart": "Speak instead of typing",
+  "@micStart": {
+    "description": "Tooltip of the mic button on Ask femio and Say it."
+  },
+  "micStop": "Stop listening",
+  "@micStop": {
+    "description": "Tooltip of the mic button while it listens."
+  },
+  "micOldAndroid": "Speaking to femio needs Android 12 or newer, so the text stays on this phone. You can use your keyboard's mic instead.",
+  "@micOldAndroid": {
+    "description": "Mic problem: Android older than 12."
+  },
+  "micNotAvailable": "This phone cannot turn speech into text without the internet, so femio's mic cannot run here. You can use your keyboard's mic instead; your keyboard's own privacy rules then apply.",
+  "@micNotAvailable": {
+    "description": "Mic problem: no on-device speech recognizer on this phone."
+  },
+  "micNoPermission": "femio needs your permission to use the microphone. Your voice is turned into text on this phone and is never recorded or sent.",
+  "@micNoPermission": {
+    "description": "Mic problem: she refused the microphone permission."
+  },
+  "micNoPermissionSettings": "The microphone is turned off for femio. To speak instead of typing, open settings and allow Microphone.",
+  "@micNoPermissionSettings": {
+    "description": "Mic problem: microphone refused for good; shown with an Open settings button."
+  },
+  "micLanguage": "This phone has no offline speech pack for this language. You can add one in your phone's settings, or use your keyboard's mic.",
+  "@micLanguage": {
+    "description": "Mic problem: no on-device speech pack for the language."
+  },
+  "micNoSpeech": "femio did not catch any words. Tap the mic and try again.",
+  "@micNoSpeech": {
+    "description": "Mic problem: heard nothing."
+  },
+  "micBusy": "The microphone is busy with another app. Try again in a moment.",
+  "@micBusy": {
+    "description": "Mic problem: microphone or recognizer busy."
+  },
+  "micOther": "The microphone could not start. Try again, or use your keyboard's mic.",
+  "@micOther": {
+    "description": "Mic problem: any other failure."
+  },
+  "sayItFoundDays": "femio found these days. Untick anything that is wrong, or remove a whole day. Nothing is saved until you tap the button below.",
+  "sayItRemoveDay": "Remove this day",
+  "sayItSaveCount": "Save {entries, plural, one{1 entry} other{{entries} entries}} on {days, plural, one{1 day} other{{days} days}}",
+  "@sayItSaveCount": {
+    "placeholders": {
+      "entries": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "sayItFuture": "femio can't log a day that hasn't happened yet, so that part of your note was left out.",
+  "sayItTooOld": "femio logs up to {days, plural, one{1 day} other{{days} days}} back, so older days in your note were left out.",
+  "@sayItTooOld": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "safetyCrisisHeading": "You don't have to face this alone",
+  "safetyCrisisBody": "If you are thinking about harming yourself, please reach out now. The help page lists crisis lines for your country.",
+  "safetyUrgentHeading": "This may need urgent care",
+  "safetyUrgentBody": "Chest pain, trouble breathing, fainting or a seizure need medical help now. Call your local emergency number.",
+  "safetyBirthControl": "femio is not a way to avoid pregnancy and can't advise on it. A doctor, pharmacist or family-planning clinic can help you choose a method.",
+  "askDiagnosisHeading": "Only a clinician can tell",
+  "askDiagnosisBody": "femio can't tell whether you have a condition. A doctor can, after talking with you and, if needed, an examination or tests. Here is what trusted sources say about it.",
+  "safetyHeavyBleedingHeading": "Heavy bleeding with dizziness",
+  "safetyHeavyBleedingBody": "ACOG says: “If you are changing pads or tampons every hour for more than 2 hours in a row, and you also have chest pain, have shortness of breath, and are lightheaded or dizzy, seek emergency medical care right away.” If that is you, call your local emergency number now. If heavy bleeding worries you, talk to your doctor.",
+  "safetyPostpartumHeading": "A warning sign after birth",
+  "safetyPostpartumBody": "In the year after birth, CDC's Hear Her campaign says to get medical care immediately for an urgent warning sign, such as heavy bleeding, a fever, a headache that won't go away, a swollen leg or thoughts of harming yourself or your baby. Call your doctor or midwife now, or your local emergency number.",
+  "askTitle": "Ask femio",
+  "askIntro": "Ask a health question. femio answers only from trusted health sources it carries on your phone, such as CDC, MedlinePlus and the Office on Women's Health, and shows where every sentence came from.",
+  "askHint": "For example: what helps with period cramps?",
+  "askAction": "Ask",
+  "askWillSend": "This is exactly the question that will be sent, with the public sources:",
+  "askSend": "Summarise with Cloud boost",
+  "askStillPersonal": "This still mentions you. Remove words like “I” or “my” and any personal details.",
+  "askCloudPrivacy": "Only this question, the public sources and the language to answer in are sent. Nothing from your log is.",
+  "askSearching": "Reading trusted sources…",
+  "askSourcesTitle": "Sources",
+  "askClinicianLine": "This is general information, not advice for you. For your own situation, talk to your clinician.",
+  "reportAnswer": "Report this answer",
+  "reportTitle": "Report this answer",
+  "reportBody": "Tell femio what was wrong. The report holds this answer and where it was made. femio adds nothing else, not your question or your records, though the answer may repeat words you used. Your phone's share sheet sends it to {email}.",
+  "@reportBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "reportWrong": "Wrong or out of date",
+  "reportUnsafe": "Unsafe or harmful",
+  "reportOffensive": "Offensive",
+  "reportOther": "Something else",
+  "reportSend": "Send report",
+  "reportPreview": "This is exactly what will be sent:",
+  "reportSubject": "femio answer report",
+  "reportThanks": "Thank you. Your report helps make femio's answers safer.",
+  "reportCopied": "Report copied. Paste it into an e-mail to {email}.",
+  "@reportCopied": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "reportText": "Reason: {reason}\nMade by: {origin}\n\nAnswer:\n{answer}",
+  "@reportText": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "origin": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "askRelatedGuides": "femio guides on this",
+  "askSearchAgain": "Ask another question",
+  "askAboutYouStays": "Your question is about you, so it stays on this phone. Here are the sources word for word.",
+  "askModelFellBack": "No on-phone or Cloud boost summary was available this time, so here are the trusted passages word for word.",
+  "askCloudUnavailable": "{why} femio shows the trusted sources word for word instead.",
+  "@askCloudUnavailable": {
+    "description": "Ask femio note when Cloud boost could not run; {why} is the reason sentence from cloudCheckFailed.",
+    "placeholders": {
+      "why": {
+        "type": "String"
+      }
+    }
+  },
+  "askNoAiHere": "AI is not available on this phone: Gemini Nano runs only on phones whose maker includes it, and Cloud boost is off. femio shows the trusted sources word for word. To use Google's cloud AI for general questions, turn on Cloud boost in Settings → Assistant.",
+  "@askNoAiHere": {
+    "description": "Ask femio note: no Gemini Nano on this phone and Cloud boost off."
+  },
+  "askNanoNotReady": "Gemini Nano is not ready on this phone yet; you can download it in Settings → Assistant. Until then femio shows the trusted sources word for word.",
+  "@askNanoNotReady": {
+    "description": "Ask femio note: Gemini Nano can be downloaded but is not ready."
+  },
+  "askAiOffNote": "The AI is off, so femio shows the trusted sources word for word. You can turn it on in Settings → Assistant.",
+  "@askAiOffNote": {
+    "description": "Ask femio note when she turned the AI off."
+  },
+  "askBoostHeading": "Cloud boost",
+  "askBoostConfirm": "This phone has no on-phone AI. With Cloud boost, Google's cloud AI can summarise these public sources for you. Check the question first.",
+  "askReadSourcesInstead": "Read the sources instead",
+  "askNotCoveredHeading": "Not covered yet",
+  "askNotCovered": "femio's trusted sources don't answer this, so femio won't guess. Try other words, read the links below, or ask your clinician.",
+  "askRegistryVersion": "Trusted sources library {version}",
+  "@askRegistryVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "askAnswerOnPhone": "Summarised on your phone by Gemini Nano, from the sources below",
+  "askAnswerCloud": "Summarised by Google's cloud AI (Cloud boost), from the sources below",
+  "askVerbatimLabel": "Word for word from trusted sources",
+  "askEnglishNote": "These sources are in English. femio shows them word for word so nothing is lost in translation.",
+  "askReadMore": "Read more from trusted organisations",
+  "askSourceCopied": "{publisher} · copied {date}",
+  "@askSourceCopied": {
+    "placeholders": {
+      "publisher": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "askSourceReviewed": "{publisher} · reviewed {date}",
+  "@askSourceReviewed": {
+    "placeholders": {
+      "publisher": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "visitButton": "Visit summary",
+  "visitTitle": "Visit summary",
+  "visitIntro": "A page to show your clinician, made from what you logged. It stays on your phone unless you share or copy it.",
+  "visitCycles": "{count, plural, =0{No complete cycle logged yet} =1{1 cycle logged: {shortest} days} other{{count} cycles logged: {shortest} to {longest} days}}",
+  "@visitCycles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "longest": {
+        "type": "int"
+      },
+      "shortest": {
+        "type": "int"
+      }
+    }
+  },
+  "visitLastPeriod": "Last period started {date}",
+  "@visitLastPeriod": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "visitIrregular": "Cycles described as irregular",
+  "visitTopTerms": "Logged most in the last 90 days",
+  "visitDays": "{days, plural, =1{1 day} other{{days} days}}",
+  "@visitDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "visitHeavyDays": "Days with heavy flow",
+  "visitOpkPositive": "Positive ovulation tests",
+  "visitTemperatureDays": "Days with a waking temperature",
+  "visitTryingFor": "Trying to conceive",
+  "visitQuestionsTitle": "Questions you could ask",
+  "visitCopy": "Copy as text",
+  "visitCopied": "Copied. Paste it into a message or your notes.",
+  "visitQ_cycleSpread": "My cycle lengths vary. Is that worth looking into?",
+  "visitQ_ttcTests": "Given how long I have been trying, which checks would you suggest?",
+  "visitQ_ovulation": "How can I find out whether I am ovulating?",
+  "visitQ_folicAcid": "Should I be taking folic acid now?",
+  "visitQ_painfulPeriods": "My period pain affects my days. What can help?",
+  "visitQ_heavyPeriods": "My periods are heavy. Is a blood test worth doing?",
+  "visitQ_moodCycle": "My mood changes a lot around my period. Can we talk about it?",
+  "visitQ_skinHair": "I have skin or hair changes along with irregular cycles. Should these be checked together?",
+  "visitQ_tiredness": "I often feel tired. Is anything worth checking?",
+  "visitQ_menopause": "Could my symptoms be linked to perimenopause, and what are my options?",
+  "visitQ_pregnancyNext": "What should I look out for before our next visit?",
+  "visitQ_pregnancyMovements": "When should I start paying attention to the baby's movements?",
+  "visitQ_anythingElse": "Is there anything in my log you would like to look at more closely?",
+  "assistantSettingsTitle": "Assistant",
+  "assistantSettingsSub": "AI on your phone, trusted sources and Cloud boost",
+  "assistantOnDeviceTitle": "AI on your phone (Gemini Nano)",
+  "assistantOnDeviceAvailable": "Ready. It reads your notes on the phone, and your words are not sent.",
+  "assistantOnDeviceDownloadable": "Can be downloaded to this phone.",
+  "assistantOnDeviceDownloading": "Downloading…",
+  "assistantOnDeviceUnavailable": "Not available on this phone. femio uses its own word list on the phone instead.",
+  "assistantDownload": "Download",
+  "assistantCloudTitle": "Cloud boost",
+  "assistantCloudOn": "On. Used only when this phone has no on-phone AI.",
+  "assistantCloudOff": "Off. Everything is done on this phone.",
+  "assistantHowItWorks": "Your log stays on your phone. Your notes and your log are read by femio's rules and, where your phone has it, by Gemini Nano on the phone. Safety rules always come first: signs of danger open the help page, and femio never advises on avoiding pregnancy. Ask femio answers only from trusted health sources carried in the app and shows them with every answer. Cloud boost is off unless you agree to it; then only what its screen lists is sent to Google.",
+  "assistantCloudNotBuilt": "Not available in this version of the app.",
+  "aiChoicesTitle": "AI and Cloud boost",
+  "aiChoicesSubOff": "Off. femio works with its own rules only.",
+  "aiChoicesSubPhone": "On, on this phone only. Your words and records are not sent.",
+  "aiChoicesSubCloud": "On, with Cloud boost for: {purposes}.",
+  "@aiChoicesSubCloud": {
+    "placeholders": {
+      "purposes": {
+        "type": "String"
+      }
+    }
+  },
+  "aiWizardStep": "Step {n} of 3",
+  "@aiWizardStep": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "aiWizardChooseHeading": "How should femio use AI?",
+  "aiModeOff": "No AI",
+  "aiModeOffSub": "femio works fully with its own rules: predictions, logging, guides and answers from trusted sources word for word.",
+  "aiModePhone": "AI on this phone only",
+  "aiModePhoneSub": "Gemini Nano runs inside your phone. Nothing you type or log leaves it. Phones without Gemini Nano use femio's rules.",
+  "aiModeCloud": "AI on this phone, plus Cloud boost",
+  "aiModeCloudSub": "If your phone has no Gemini Nano, what you choose and approve can be answered by Google's cloud AI.",
+  "aiWizardReadHeading": "What this means",
+  "aiWizardOffBody": "femio stops using AI. Your records, predictions, reminders and guides stay as they are. Nothing is sent anywhere.",
+  "aiWizardPhoneBody": "Your words and your record are read only on this phone, by Gemini Nano where your phone has it. femio's safety rules always run first: warning signs and help-now numbers never wait for the AI. Answers are wellness information with their sources, to talk over with your clinician. The AI never changes your record unless you confirm.",
+  "aiWizardConfirmHeading": "Confirm",
+  "aiAckWellness": "I understand that femio's AI gives wellness information from trusted sources, not medical advice, and that I should talk to a clinician about my health.",
+  "aiAckNotice": "I have read femio's privacy notice.",
+  "aiAckCloud": "I understand what Cloud boost may send, who receives it, and that I can turn it off at any time.",
+  "aiWizardOffConfirm": "Nothing to tick: turning AI off is always one step. Your choice is recorded with the date.",
+  "aiWizardLessConfirm": "Nothing to tick: using less of the AI is always one step. Your choice is recorded with the date.",
+  "@aiWizardLessConfirm": {
+    "description": "Confirm step when she steps down from Cloud boost to on-phone AI: no statements to tick (withdrawal as easy as agreeing)."
+  },
+  "aiWizardNext": "Next",
+  "aiWizardBack": "Back",
+  "aiWizardSave": "Confirm my choice",
+  "aiConfirmDialogTitle": "Confirm this change?",
+  "aiConfirmDialogBody": "{mode, select, off{femio will stop using AI.} phone{femio will use AI on this phone only. Nothing will be sent.} other{femio will use AI on this phone, and Cloud boost for: {purposes}.}} A dated receipt of this choice is kept in your record.",
+  "@aiConfirmDialogBody": {
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      },
+      "purposes": {
+        "type": "String"
+      }
+    }
+  },
+  "aiConfirmDialogYes": "Confirm",
+  "aiConfirmDialogNo": "Cancel",
+  "aiChoiceSaved": "Saved. A dated receipt is in My AI choices.",
+  "aiRecordTitle": "My AI choices",
+  "aiRecordSub": "Every choice you made, with its date",
+  "aiRecordIntro": "Each time you change femio's AI or Cloud boost, femio keeps a receipt here: what you chose, the statements you ticked, when, and the version and language of the text you read. Receipts stay on this phone and travel inside your encrypted backup. Each one is sealed with a code that changes if the receipt is edited.",
+  "aiRecordIntact": "Seals check out: every receipt matches the seal written with it.",
+  "aiRecordBroken": "A receipt does not match its seal: this copy was damaged or edited after it was saved.",
+  "aiRecordEmpty": "No choices recorded yet.",
+  "aiRecordAi": "AI on this phone: {state, select, on{On} off{Off} other{Not recorded}}",
+  "@aiRecordAi": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "aiRecordCloud": "Cloud boost: {purposes}",
+  "@aiRecordCloud": {
+    "placeholders": {
+      "purposes": {
+        "type": "String"
+      }
+    }
+  },
+  "aiRecordCloudOff": "Off",
+  "aiRecordAcks": "Ticked: {statements}",
+  "@aiRecordAcks": {
+    "placeholders": {
+      "statements": {
+        "type": "String"
+      }
+    }
+  },
+  "aiAckShortWellness": "wellness information only",
+  "aiAckShortNotice": "privacy notice read",
+  "aiAckShortCloud": "Cloud boost understood",
+  "aiRecordMeta": "Text version {version} · shown in {lang} · seal {seal}",
+  "@aiRecordMeta": {
+    "placeholders": {
+      "version": {
+        "type": "int"
+      },
+      "lang": {
+        "type": "String"
+      },
+      "seal": {
+        "type": "String"
+      }
+    }
+  },
+  "aiRecordShare": "Share a copy",
+  "aiRecordShareSubject": "My femio AI choices",
+  "cloudCheckButton": "Check Cloud boost",
+  "cloudCheckNote": "Sends one fixed sentence with nothing about you (\"Reply with the single word OK.\") to Google's cloud AI and shows what happened.",
+  "cloudCheckRunning": "Checking…",
+  "cloudCheckOk": "Cloud boost works: Google's cloud AI answered in {seconds} s.",
+  "@cloudCheckOk": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudCheckFailed": "{reason, select, app_check{Google did not accept this copy of femio (App Check), so Cloud boost cannot run on it yet. Try again later.} service_disabled{The cloud AI service is switched off for femio. Try again later.} quota{Cloud boost has reached its limit for now. Try again later.} location{Google's cloud AI is not offered in your country.} network{No internet connection.} timeout{Google's cloud AI did not answer within 20 seconds.} not_configured{This copy of femio is not set up for Cloud boost.} api_key{This copy of femio is not set up for Cloud boost.} permission{This copy of femio is not set up for Cloud boost.} other{Cloud boost did not answer.}}",
+  "@cloudCheckFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "cloudCheckCode": "Code for support: {code}",
+  "@cloudCheckCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "boostTitle": "Cloud boost",
+  "boostIntro": "Some phones have no on-phone AI. On those phones, Cloud boost lets Google's cloud AI summarise trusted sources for a question you approve, or put your tips in order. It is optional and stays off unless you agree below. Everything else in femio works without it.",
+  "boostSendsHeading": "What may be sent",
+  "boostStageLabel": "Life stage",
+  "boostStage": "{value, select, period{Tracking periods} ttc{Trying to conceive} pregnant{Pregnant} postpartum{After birth} menopause{Menopause} other{Not set}}",
+  "@boostStage": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "boostRegularityLabel": "Cycle regularity",
+  "boostRegularity": "{value, select, regular{Regular} variable{Varies} unknown{Not known yet} notApplicable{Not tracked now} other{Not known yet}}",
+  "@boostRegularity": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "boostCategoriesLabel": "Kinds of symptom logged in the last month",
+  "boostCategory": "{value, select, pain{Pain} mood{Mood} digestion{Digestion} sleepAndEnergy{Sleep and energy} skinAndHair{Skin and hair} hotFlashes{Hot flushes} bladder{Bladder} other{Other}}",
+  "@boostCategory": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "boostNone": "None",
+  "boostStreakLabel": "Logging streak",
+  "boostStreak": "{value, select, none{None} underAWeek{Under a week} weeks{A few weeks} overAMonth{Over a month} other{None}}",
+  "@boostStreak": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "boostNeverHeading": "What is never sent",
+  "boostNever": "Nothing else from your record: not your log, notes, dates, cycle lengths, medicines, lab results, visits, documents, photos or birth year. Never your contacts or advertising ID.",
+  "boostTurnOff": "Turn off Cloud boost",
+  "boostNotNow": "Not now",
+  "boostAgreeQuestions": "I agree that femio may send a general question I approve, one at a time, with the public sources it found and the language to answer in, so Google's cloud AI can summarise them. femio removes numbers, e-mail addresses and links first, and I see and can edit the exact text before anything is sent.",
+  "boostAgreeTips": "I agree that femio may send these four broad facts about my health, exactly as shown, so Google's cloud AI can put my tips in order. This happens in the background while Cloud boost is on.",
+  "boostPurposeQuestions": "General questions",
+  "boostPurposeTips": "Tips from four broad facts",
+  "boostWhoHeading": "Who receives it, and where",
+  "boostWho": "Google processes it for femio through Firebase AI Logic (the Gemini Developer API, paid tier). Google may process it in the United States or other countries where it has servers, under its data processing terms. femio (KM Digital Labs, Cairo, Egypt) decides what is sent and is responsible for it.",
+  "boostKeptHeading": "How long it is kept",
+  "boostKept": "femio has no server and keeps none of it. Under the paid terms femio uses, Google does not use it to improve its products. Google keeps it for up to 55 days to detect misuse, and people at Google may review content that its systems flag as misuse.",
+  "boostAlsoSeen": "Like any internet connection, Google also sees your phone's internet address, and a check from Google Play that the request comes from the real femio app.",
+  "boostChoiceHeading": "Your choice",
+  "boostChoice": "Agreeing is optional, and you can agree to one use and not the other. You can turn Cloud boost off at any time, here or in Settings › Assistant, as easily as you turned it on. Each phone asks again: a restored backup does not carry your agreement.",
+  "boostReadNotice": "Read the privacy notice",
+  "boostExplicit": "These facts and questions are about your health. By ticking a box and pressing Confirm my choice, you give your explicit consent to that use only. femio keeps a dated, sealed record of your choice on this phone, which you can see in My AI choices.",
+  "boostAgree": "I agree",
+  "boostReceiptHeading": "Your agreement",
+  "boostReceipt": "You agreed on {date} to: {purposes}.",
+  "@boostReceipt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "purposes": {
+        "type": "String"
+      }
+    }
+  },
+  "boostWithdrawEffect": "Turning it off stops anything new being sent. It cannot recall what was already sent.",
+  "tip_trackDatesHelps": "Noting your period dates in the app helps you see your own pattern and gives a clinician clear facts.",
+  "tip_periodLongerThanSeven": "A period that lasts longer than 7 days is worth mentioning to a clinician.",
+  "tip_bleedingBetweenPeriods": "Bleeding between periods is worth mentioning to a clinician, so the cause can be looked into.",
+  "tip_irregularCheckIn": "Cycles shorter than 21 or longer than 35 days are called irregular. Mention this to a clinician, who can look at your dates with you.",
+  "tip_stoppedThreeMonths": "A period that stops for more than three months without a clear reason is worth a clinician's check, whatever your age.",
+  "tip_irregularWithOtherSigns": "Irregular periods together with other changes, such as weight gain, extra hair on your face, or dry or oily skin, are worth mentioning to a clinician.",
+  "tip_periodPainSeeClinician": "Period pain that stops you doing your usual daily activities is a reason to see a clinician.",
+  "tip_severePainUrgent": "If pelvic or period pain is severe or worse than usual and painkillers have not helped, ask for urgent medical advice.",
+  "tip_symptomDiaryBeforeVisit": "Before a visit about period problems, a diary of your symptoms across the whole cycle gives your clinician a detailed picture of what happens and when.",
+  "tip_heavyOrTired": "Periods that keep you from daily activities, or leave you tired or short of breath a lot, can be signs of heavy periods. A clinician can help.",
+  "tip_pmsDiary": "Keeping a diary of your symptoms for at least two cycles helps a clinician see whether they follow your period.",
+  "tip_headachesAroundPeriod": "Migraines that come regularly before or during your period are worth mentioning to a clinician. A diary next to your period dates helps.",
+  "tip_urineInfectionSeeClinician": "If you think you may have a urine infection, it is important to see a clinician. A urine test can tell.",
+  "tip_leakingUrineTellClinician": "If you leak urine, it is worth telling a clinician, whatever the type or cause.",
+  "tip_cervicalScreeningTip": "WHO advises cervical screening every 5 to 10 years from age 30; local programmes vary. Ask your clinic whether you are due.",
+  "tip_ttcOneYear": "If a year of trying has passed without a pregnancy, it is a good idea to see a clinician and have the common causes checked.",
+  "tip_ttcAgeSixMonths": "At 35 or older, it is advised to see a clinician after six months of trying, not twelve.",
+  "tip_ttcIrregularNoWait": "With irregular or no periods, it is worth talking to a clinician about trying to conceive without waiting a full year.",
+  "tip_regularSexTakesTime": "Most couples where the woman is under 40 conceive within a year of regular sex every 2 to 3 days. It can take time.",
+  "tip_testingTooEarly": "Testing very early can give a false negative. Follow the test's own instructions.",
+  "tip_folicAcidBeforePregnancy": "Folic acid, a B vitamin, is advised from at least a month before pregnancy. Ask a clinician how to get enough.",
+  "tip_talkBeforeTrying": "It is a good idea to talk to a clinician before trying to get pregnant. They can help you get your body ready.",
+  "tip_tryingIsStressful": "Trying to conceive can be stressful. Counselling and support groups may help you cope; you can ask a clinician about them.",
+  "tip_movementsChangeCallNow": "If your baby moves less than usual or the usual pattern changes, call your midwife or maternity unit at once, even in the middle of the night.",
+  "tip_firstMovementsBy24": "You should start to feel your baby move between 16 and 24 weeks. If there has been no movement by 24 weeks, tell your midwife.",
+  "tip_preeclampsiaSigns": "A severe headache that painkillers do not ease, vision problems, pain below the ribs or sudden swelling need checking at once. Call your maternity unit.",
+  "tip_antenatalChecksMatter": "Blood pressure and urine checks at antenatal visits can find changes you cannot feel, so try to keep every appointment.",
+  "tip_screeningVersusDiagnostic": "Two kinds of tests are offered to every pregnant woman: screening tests, which show a chance, and follow-up tests, which give a firmer answer. Ask which suit you.",
+  "tip_glucoseScreening": "All pregnant women should be screened for gestational diabetes. Ask your midwife or doctor when yours is planned.",
+  "tip_rhBloodGroup": "A simple blood test shows your blood type and Rh status, usually at your first antenatal visit. Ask what yours is and whether it matters for your care.",
+  "tip_mainScanBetween18And21": "A detailed scan is usually done between 18 and 21 weeks. It checks your baby's growth and looks for certain conditions.",
+  "tip_severeSicknessTellEarly": "If you are being sick often and cannot keep food down, tell your midwife or doctor as soon as you can, so they can help you keep fluids down.",
+  "tip_itchTellMidwife": "Itching is common in pregnancy, but it can be the first sign of a liver condition called ICP. Tell your midwife or doctor so it can be checked.",
+  "tip_pretermLabourSigns": "Signs of early labour include contractions every 10 minutes or more often, leaking fluid or bleeding, pelvic pressure and a low, dull backache. Contact your midwife, doctor or maternity unit.",
+  "tip_tirednessInPregnancy": "Tiredness in pregnancy has many causes, and anaemia is one of them. Mention ongoing tiredness to your midwife or doctor.",
+  "tip_lowMoodPerinatal": "Feeling low is common in pregnancy and after birth, and support is available. Tell your midwife or doctor, even if you only have some of the signs.",
+  "tip_anxietyInPregnancy": "Anxiety in pregnancy can often be helped with talking therapy. Tell your midwife or doctor how you really feel.",
+  "tip_warningSignsPregnancyAndYear": "Some warning signs need care at once, in pregnancy and for a year after birth: a headache that will not go away, vision changes, fever, trouble breathing, severe belly pain.",
+  "tip_postnatalCheckSixToEight": "A postnatal check around 6 to 8 weeks after birth makes sure you feel well and are recovering. Write down your questions to take along.",
+  "tip_painfulFeedsGetHelp": "If you are putting off feeds because breastfeeding hurts, get help from a lactation consultant.",
+  "tip_tirednessAfterBirthThyroid": "Tiredness after birth has many causes. Thyroid inflammation affects about 1 in 20 women in the first year after birth, so mention lasting tiredness to a clinician.",
+  "tip_bleedingUpToSixWeeks": "Spotting or bleeding like a period, on and off, can last up to six weeks after birth. Tell a clinician if you are worried.",
+  "tip_babyBluesPassing": "Feeling down, anxious or irritable for a few days after birth is very common and usually passes within 2 weeks. If it lasts longer, tell a clinician.",
+  "tip_periodChangesFirstSign": "A change in your periods is usually one of the first signs of perimenopause. They may come more or less often, and be heavier or lighter.",
+  "tip_twelveMonthsMeansMenopause": "Menopause means 12 months without a period. In the years before, cycles often vary, with longer or shorter gaps.",
+  "tip_bleedingAfterMenopause": "Bleeding after menopause, meaning 12 months with no period, is important to tell a clinician about, so the cause can be found.",
+  "tip_hotFlushesTalkOptions": "If lifestyle changes are not enough for hot flushes, contact a clinician. They will talk through your symptoms, history and preferences.",
+  "tip_boneStrengthMenopause": "Loss of bone density is more likely around menopause. Ask a clinician about bone health and what suits you.",
+  "tip_drynessManyTreatments": "There are many treatments for vaginal dryness. It is worth asking a clinician what could suit you.",
+  "tip_heartbeatAroundMenopause": "A faster or more noticeable heartbeat can be part of perimenopause and menopause. Note when it happens and tell a clinician.",
+  "tip_lowMoodMenopause": "Low mood and anxiety can be part of the menopause transition. If they are hard to manage, talk to a clinician.",
+  "visitQ_periodsStoppedChecks": "My periods have become very infrequent or have stopped. Which checks could find out why?",
+  "visitQ_irregularCauses": "What could explain my irregular cycles, and would any tests or scans help?",
+  "visitQ_irregularAcneChecks": "I have irregular periods and acne. Which checks could look for a cause?",
+  "visitQ_painCauseChecks": "My period pain keeps getting in the way of my days. Which checks could find out why?",
+  "visitQ_heavyAndTiredBloodTest": "My periods may be heavy and I feel tired a lot. Should I have blood tests, for example for iron?",
+  "visitQ_diaryReviewCycle": "Can we go through my symptom diary to see whether my symptoms follow my cycle?",
+  "visitQ_headacheDiaryReview": "My migraines often come around my period. Can we look at my diary together?",
+  "visitQ_cervicalScreeningDue": "Am I up to date with cervical screening, and which test does your clinic use?",
+  "visitQ_checksForCouple": "Which fertility checks do you suggest for me, and for a partner if I have one?",
+  "visitQ_ttcOverThirtyFiveSooner": "I am 35 or older and have been trying for about six months or more. Should I start fertility checks now?",
+  "visitQ_irregularTryingNow": "My cycles are irregular and I am trying to conceive. Should we talk about help now rather than waiting a year?",
+  "visitQ_preconceptionReview": "We are planning a pregnancy. Is there anything in my health or medicines to review first?",
+  "visitQ_ttcSupportOptions": "Trying to conceive is weighing on me. Where can I find counselling or support?",
+  "visitQ_pregnancyTestsOffered": "Which screening tests and follow-up tests are offered in my pregnancy, and what does each one tell me?",
+  "visitQ_glucoseTestWhen": "When will I be tested for gestational diabetes, and could it be earlier for me?",
+  "visitQ_movementsCallWho": "Who do I call if my baby's movements change, including at night?",
+  "visitQ_sameDayWarningSigns": "Which signs should make me call the maternity unit the same day?",
+  "visitQ_rhFactorChecked": "Has my blood group and Rh factor been checked, and does it change anything in my care?",
+  "visitQ_pregnancyLowMoodSupport": "I have felt low or very worried for a while. What support is available?",
+  "visitQ_severeSicknessHelp": "My sickness makes it hard to keep food and drink down. What help is available?",
+  "visitQ_itchBloodTests": "I have had itching in pregnancy. Should I have blood tests to check my liver?",
+  "visitQ_pretermSignsPlan": "Which signs of early labour should make me call or come in, and where do I go out of hours?",
+  "visitQ_postnatalCheckTalk": "Can we go through how I am recovering, including bleeding, pain, mood and bladder changes?",
+  "visitQ_postnatalMoodHelp": "I have felt low or anxious since the birth. What help is there?",
+  "visitQ_latchCheck": "Feeding hurts. Could someone watch a feed and check how my baby latches?",
+  "visitQ_warningSignsYearAfter": "Which symptoms in the year after birth should make me seek care at once?",
+  "visitQ_thyroidAfterBirth": "I have felt very tired since the birth. Should my thyroid be checked with a blood test?",
+  "visitQ_urineLeaksHelp": "I leak urine. What can help, and would pelvic floor exercises suit me?",
+  "visitQ_hotFlushOptions": "Hot flushes or night sweats are affecting my days. What options could we talk through?",
+  "visitQ_changedBleedingChecks": "My bleeding pattern has changed. Which checks are worth doing?",
+  "visitQ_bleedingAfterMenopauseChecks": "I have had bleeding or spotting at this stage. What checks do I need, and how soon?",
+  "visitQ_boneAndHeartHealth": "What can I do to protect my bone and heart health at this stage?",
+  "visitQ_drynessWhatHelps": "I have vaginal dryness or discomfort. What can help, and what needs checking?",
+  "visitQ_urineTestAgain": "My urine symptoms keep coming back. Should I have a urine test, and how can we find the cause?",
+  "visitQ_thyroidCheckIrregular": "My periods are irregular and my hair is thinning. Should my thyroid be checked with a blood test?",
+  "tipsTitle": "For you",
+  "tipsSource": "Source: {publisher}",
+  "tipsChosenOnPhone": "Chosen on your phone from your log. Each tip is a reviewed sentence with its source.",
+  "tipsOrderedCloud": "Put in order with Cloud boost, from broad facts only.",
+  "@tipsSource": {
+    "placeholders": {
+      "publisher": {
+        "type": "String"
+      }
+    }
+  },
+  "legendPossible": "Period possible (low confidence)",
+  "confidenceLowShort": "Low confidence",
+  "upcomingPeriodsTitle": "Next periods",
+  "upcomingPeriodsWider": "Each later period is a wider range: the further ahead, the less certain.",
+  "upcomingPeriodsOnlyNext": "Only the next period is shown: your logged cycles vary too much, or there are too few yet, to reach further ahead.",
+  "todayUrgentBody": "If something feels severe or sudden, get care now. The emergency numbers for your country are one tap away.",
+  "toolsTitle": "Calculators",
+  "toolsSub": "These calculators give general estimates for learning and planning, not medical advice. Talk to your clinician about your health.",
+  "toolDueTitle": "Due date calculator",
+  "toolDueDesc": "From your last period, conception, an IVF transfer or a scan.",
+  "toolCalTitle": "Pregnancy calendar",
+  "toolCalDesc": "The dates of every pregnancy week, with each week's guide.",
+  "toolGainTitle": "Pregnancy weight gain",
+  "toolGainDesc": "The reference range for your BMI before pregnancy.",
+  "toolDueMethodLabel": "How do you know the date?",
+  "toolDueMethodLmp": "Last period",
+  "toolDueMethodConception": "Conception",
+  "toolDueMethodTransfer": "IVF transfer",
+  "toolDueMethodScan": "Dating scan",
+  "toolEmbryoLabel": "Embryo age at transfer",
+  "toolEmbryo3": "Day 3",
+  "toolEmbryo5": "Day 5",
+  "toolPromptLmp": "Tap the day your last period started",
+  "toolPromptConception": "Tap the day you conceived",
+  "toolPromptTransfer": "Tap the day of the embryo transfer",
+  "toolPromptScan": "Tap the day of your scan",
+  "toolCycleLabel": "Cycle length",
+  "toolDays": "{count, plural, one {{count} day} other {{count} days}}",
+  "@toolDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toolScanWeeksLabel": "Weeks on the scan report",
+  "toolScanDaysLabel": "Extra days on the report",
+  "toolWeeks": "{count, plural, one {{count} week} other {{count} weeks}}",
+  "@toolWeeks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toolTermWindow": "Most babies arrive between {start} and {end}.",
+  "@toolTermWindow": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "toolScanNote": "This uses the weeks and days on your scan report as written. If your clinician has given you a due date, follow theirs.",
+  "toolEstimateNote": "These dates are estimates based on the date you entered. Every body is different.",
+  "toolClinicianAdjust": "Your clinician may adjust the date after a scan.",
+  "toolCalMethodLabel": "Which date do you know?",
+  "toolCalMethodEdd": "Due date",
+  "toolCalMethodLmp": "Last period",
+  "toolCalPromptEdd": "Tap your due date",
+  "toolCalEyebrow": "Your pregnancy, week by week",
+  "toolCalTrimesterLine": "Second trimester from {second}; third trimester from {third}.",
+  "@toolCalTrimesterLine": {
+    "placeholders": {
+      "second": {
+        "type": "String"
+      },
+      "third": {
+        "type": "String"
+      }
+    }
+  },
+  "toolCalWeek": "Week {week}",
+  "@toolCalWeek": {
+    "placeholders": {
+      "week": {
+        "type": "String"
+      }
+    }
+  },
+  "toolCalCurrent": "This week",
+  "toolCalReadGuide": "Read the week {week} guide",
+  "@toolCalReadGuide": {
+    "placeholders": {
+      "week": {
+        "type": "String"
+      }
+    }
+  },
+  "toolGainIntro": "Enter your weight before pregnancy and your height to see the reference range for total weight gain over the pregnancy, from the Institute of Medicine (2009). Nothing is stored.",
+  "toolGainWeight": "Weight before pregnancy (kg)",
+  "toolGainHeight": "Height (cm)",
+  "toolGainBabiesLabel": "How many babies?",
+  "toolGainBabiesOne": "One",
+  "toolGainBabiesTwo": "Twins",
+  "toolGainBabiesMore": "Three or more",
+  "toolGainBmiLine": "BMI before pregnancy: {value} ({band})",
+  "@toolGainBmiLine": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "band": {
+        "type": "String"
+      }
+    }
+  },
+  "toolBandUnder": "under {limit}",
+  "@toolBandUnder": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "toolBandBetween": "{low} to under {high}",
+  "@toolBandBetween": {
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "toolBandFrom": "{limit} or more",
+  "@toolBandFrom": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "toolGainEyebrow": "Reference range for total gain over the whole pregnancy",
+  "toolGainRangeKg": "{low} to {high} kg",
+  "@toolGainRangeKg": {
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "toolGainRangeLb": "{low} to {high} lb",
+  "@toolGainRangeLb": {
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "toolGainOtherUnit": "That is {range}.",
+  "@toolGainOtherUnit": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "toolGainNoRangeTwins": "The Institute of Medicine gives no range for twins when BMI before pregnancy is under 18.5. Your clinician will advise.",
+  "toolGainNoRangeMultiples": "The Institute of Medicine gives no range for three or more babies. Your clinician will advise.",
+  "toolGainNote": "This is a reference range for your BMI band before pregnancy, not a target or a judgement. Your clinician may suggest a different range for you.",
+  "toolGainSource": "Source: Institute of Medicine (2009), \"Weight Gain During Pregnancy\"; the same ranges are used by CDC and ACOG.",
+  "toolGainOutOfRange": "Enter a weight from {minW} to {maxW} kg and a height from {minH} to {maxH} cm.",
+  "@toolGainOutOfRange": {
+    "placeholders": {
+      "minW": {
+        "type": "String"
+      },
+      "maxW": {
+        "type": "String"
+      },
+      "minH": {
+        "type": "String"
+      },
+      "maxH": {
+        "type": "String"
+      }
+    }
+  },
+  "toolNothingSaved": "Nothing you enter here is saved.",
+  "updateBannerBody": "A new version of femio is ready.",
+  "updateBannerAction": "Update",
+  "@updateBannerBody": {
+    "description": "Quiet card on the home screen when Google Play has a newer femio (R12.3)."
+  },
+  "@updateBannerAction": {
+    "description": "Button on the update card; starts Google Play's update."
+  },
+  "leaveTitle": "What can leave this phone",
+  "@leaveTitle": {
+    "description": "Settings › Privacy screen listing every network path (R8.21, rule 4)."
+  },
+  "leaveIntro": "Your records stay on this phone: your cycle and pregnancy log, notes, health record (visits, lab results, medicines and more), documents and photos, and your birth year. femio asks your birth year to check you are 18 or over and to fit what it expects to your age. Below is every way anything can leave this phone.",
+  "leaveBoostOff": "Off",
+  "leaveBoostOn": "On for: {purposes}",
+  "@leaveBoostOn": {
+    "description": "Cloud boost status; purposes is a comma-separated list of the consented uses.",
+    "placeholders": {
+      "purposes": {
+        "type": "String"
+      }
+    }
+  },
+  "leaveBoostBody": "Only if you agree: a general question you approve, or four broad facts, goes to Google's cloud AI. Google Play also confirms the request comes from the real femio app.",
+  "leaveModelHeading": "The on-phone AI model",
+  "leaveModelBody": "If you tap Download, Android's AI service (AICore, run by Google) downloads Gemini Nano and keeps it up to date. Whenever the on-phone AI runs, Google's AI software may send Google technical usage information, such as an identifier for this installation, device and app details, errors, speed and the size of a request. It does not include your words, and femio adds none of your records to it. If you tap Download under “Translate for the AI on this phone”, Google’s ML Kit downloads a language file of about 30 MB; translation then runs on the phone, and the pair of languages may be part of that usage data. Speech to text, translation and reading your documents all run on the phone: no audio, text or document is sent.",
+  "leavePlayHeading": "Google Play",
+  "leavePlayBody": "Google Play installs and updates femio, may show its rating request, and handles femio Plus payments. It tells us only totals, such as installs and crashes. femio sends Google Play nothing of yours.",
+  "leaveBackupHeading": "Your backup",
+  "leaveBackupBody": "A backup, with the documents and photos you added, goes only where you choose to save it, sealed with your passphrase.",
+  "leaveLinksHeading": "Links you open",
+  "leaveLinksBody": "Sources and pages you open go to your browser, which visits that website.",
+  "leaveNever": "Nothing else leaves. femio has no ads, no account, and no analytics or tracking tools of its own. On the phone itself, words you write for a medicine reminder show on your lock screen, and widget details you turn on show on your home screen; femio keeps that short text unencrypted so Android can show it.",
+  "leaveSettingsSub": "Every way anything reaches the internet",
+  "assistantMasterTitle": "Use the assistant",
+  "assistantMasterOff": "Off: femio answers from its rules and guides only. No AI runs, on the phone or in the cloud.",
+  "assistantMasterOn": "On: the AI adds explanations beside femio's own answers. Everything works without it.",
+  "@assistantMasterTitle": {
+    "description": "Settings › Assistant master switch for every AI use (ADR-081 kill switch 3)."
+  },
+  "aiSeesTitle": "What the AI can see",
+  "aiSeesSub": "Each AI feature, where it runs and what it receives",
+  "aiSeesIntro": "The AI never sees your whole record. Each feature receives only the items listed under it, and femio's own safety rules always answer first.",
+  "aiSeesOff": "The assistant is off, so none of these run.",
+  "aiUseAskInCloud": "Ask femio with Cloud boost",
+  "aiUseTips": "Tips for you",
+  "aiHelpsAsk": "Turns the trusted sources into a short, plain answer to your question, with the sources linked. Without it, you read the source passages themselves.",
+  "@aiHelpsAsk": {
+    "description": "AI choices list: what Ask femio's AI does for her."
+  },
+  "aiHelpsAskCloud": "For phones without AI built in: after you approve your question, with anything personal taken out, Google's AI writes the short answer from the same trusted sources.",
+  "@aiHelpsAskCloud": {
+    "description": "AI choices list: what Cloud boost does for her."
+  },
+  "aiHelpsSayIt": "Turns one sentence, like “cramps since this morning, tired”, into today's log; you tick what to keep. Without it, femio matches the words itself.",
+  "@aiHelpsSayIt": {
+    "description": "AI choices list: what Say it's AI does for her."
+  },
+  "aiHelpsTips": "Puts the tips most useful for where you are now at the top. Without it, they keep femio's own order.",
+  "@aiHelpsTips": {
+    "description": "AI choices list: what tip ordering does for her."
+  },
+  "aiHelpsVisit": "Puts the questions that matter most for your next doctor visit at the top. Without it, they keep femio's own order.",
+  "@aiHelpsVisit": {
+    "description": "AI choices list: what visit question ordering does for her."
+  },
+  "aiWherePhone": "Runs on this phone only",
+  "aiWhereHybrid": "On this phone, or in Google's cloud only if you agreed to Cloud boost",
+  "aiWriteNone": "Never changes your record",
+  "aiWriteDraft": "Suggests a draft; nothing is saved until you check it and tap Save",
+  "aiSeesLabel": "What it receives",
+  "aiSeesHerQuestion": "The question you typed",
+  "aiSeesPassages": "Passages from femio's trusted sources (public text, not yours)",
+  "aiSeesNote": "The note you typed",
+  "aiSeesBands": "Four broad facts: life stage, cycle regularity, kinds of symptom, logging streak",
+  "aiSeesIds": "femio's own reviewed tips or questions, to put in order",
+  "aiSeesVisitFacts": "Your visit summary: goal, cycles counted, shortest and longest cycle, last period date, regularity",
+  "@aiSeesTitle": {
+    "description": "Settings › Assistant screen generated from usePolicies (R10.3, ADR-081)."
+  },
+  "aiSeesApprovedQuestion": "Your question; in the cloud, only the version you approved, with numbers, e-mail addresses and links removed",
+  "assistIntroTitle": "Meet femio's assistant",
+  "assistIntroPhone": "It works on this phone. It answers from femio's trusted sources, turns a sentence into log entries, and suggests questions for your visits. Your records stay here.",
+  "assistIntroRules": "It never tells you what condition you have. femio's safety rules always answer first, and nothing is saved until you confirm it.",
+  "assistIntroCloudTitle": "Cloud boost, only if you choose it",
+  "assistIntroCloudBody": "If this phone cannot run the AI itself, you can let a general question you approve, or four broad facts, go to Google's cloud AI. It stays off unless you turn it on.",
+  "assistIntroCloudAction": "Choose Cloud boost",
+  "assistIntroContinue": "Continue on this phone",
+  "assistIntroSettings": "You can change this, or turn the assistant off, in Settings › Assistant.",
+  "assistDoorAsk": "Ask a question",
+  "assistDoorAskSub": "Answers from trusted sources, with links",
+  "assistDoorSayIt": "Say how today went",
+  "assistDoorSayItSub": "One sentence becomes today's log; you check it first",
+  "assistDoorVisitSub": "A summary of your log and questions to take along",
+  "@assistIntroTitle": {
+    "description": "R8.3 first-use sheet before the assistant's doors (ADR-079/080)."
+  },
+  "thisWeekTitle": "This week: week {week}",
+  "@thisWeekTitle": {
+    "description": "R8.6 Today card title; week is completed weeks (the guide's number).",
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "weekGuideTitle": "Week {week}",
+  "@weekGuideTitle": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "weekSecBaby": "Baby",
+  "weekSecBody": "Your body",
+  "weekSecNotice": "What you may notice",
+  "weekSecCare": "Care around now",
+  "weekSecTip": "Tip",
+  "weekReadFull": "Read the week {week} guide",
+  "@weekReadFull": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "pregWeeksTitle": "Your pregnancy by week",
+  "pregWeeksHint": "Counted from your due date. Tap a week to read its guide.",
+  "pregWeekCurrentLabel": "Week {week}, your week now",
+  "@pregWeekCurrentLabel": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "sectionBleedingPregnant": "Bleeding or spotting",
+  "bleedingPregnantNote": "Bleeding in pregnancy is common, but it can be a sign of something serious. Tell your midwife or doctor about any bleeding.",
+  "@bleedingPregnantNote": {
+    "description": "R8.7, MR-29: NHS 'Vaginal bleeding in pregnancy' (read 2026-10-30). Arabic wording is the owner's to confirm (D-10)."
+  },
+  "logAllItems": "All log items",
+  "logAllItemsSub": "Ovulation test and temperature, hidden in pregnancy",
+  "sayItHintTtc": "For example: positive ovulation test, mild cramps and bloating",
+  "@sayItHintTtc": {
+    "description": "R8.4: Say it example for trying to conceive. Every phrase must be one the Say it rules can log (stage_hints_test)."
+  },
+  "sayItHintPregnant": "For example: morning sickness, backache and so tired",
+  "sayItHintPostpartum": "For example: poor sleep, back pain and feeling low",
+  "sayItHintMenopause": "For example: hot flushes, night sweats and poor sleep",
+  "askHintTtc": "For example: when is my fertile window?",
+  "@askHintTtc": {
+    "description": "R8.4: Ask femio example for trying to conceive. Must find a passage in the registry and trip no safety rule (stage_hints_test)."
+  },
+  "askHintPregnant": "For example: what helps with heartburn in pregnancy?",
+  "askHintPostpartum": "For example: what helps with sore nipples when breastfeeding?",
+  "askHintMenopause": "For example: what helps with hot flushes?",
+  "calendarHintNoEstimates": "Tap a day to log it. Days you logged are filled in.",
+  "@calendarHintNoEstimates": {
+    "description": "R8.4: Calendar hint in pregnancy and menopause, where the calendar shows no estimates."
+  },
+  "whyRangeAction": "Why this range?",
+  "@whyRangeAction": {
+    "description": "R9.6: opens the sheet that explains the next-period range from her own log."
+  },
+  "whyRangeTitle": "Why this range",
+  "whyRangeStated": "femio cannot measure a cycle from your log yet, so it starts from the cycle length you gave: {length}. The range is {margin} either side.",
+  "@whyRangeStated": {
+    "placeholders": {
+      "length": {
+        "type": "String"
+      },
+      "margin": {
+        "type": "String"
+      }
+    }
+  },
+  "whyRangeCycles": "{count, plural, =1{femio measured 1 cycle from the periods you logged.} other{femio measured {count} cycles from the periods you logged.}}",
+  "@whyRangeCycles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "whyRangeAverage": "Your recent cycles average {length}, so the middle of the range is {length} after your last period started.",
+  "@whyRangeAverage": {
+    "placeholders": {
+      "length": {
+        "type": "String"
+      }
+    }
+  },
+  "whyRangeSpread": "Your shortest and longest cycles are {spread} apart, so the range is {margin} either side of the middle.",
+  "@whyRangeSpread": {
+    "placeholders": {
+      "spread": {
+        "type": "String"
+      },
+      "margin": {
+        "type": "String"
+      }
+    }
+  },
+  "whyRangeSpreadNone": "Your cycles have all been the same length, so the range is the narrowest femio shows: {margin} either side.",
+  "@whyRangeSpreadNone": {
+    "placeholders": {
+      "margin": {
+        "type": "String"
+      }
+    }
+  },
+  "whyRangeIrregular": "Your cycles differ by more than {limit}, so femio shows only the next period, as a wider range, and never counts days late.",
+  "@whyRangeIrregular": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "whyRangeNextMedium": "{count, plural, =1{One more logged cycle that stays as steady would raise this to medium confidence.} other{{count} more logged cycles that stay as steady would raise this to medium confidence.}}",
+  "@whyRangeNextMedium": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "whyRangeNextHigh": "{count, plural, =1{One more logged cycle that stays as steady would raise this to high confidence.} other{{count} more logged cycles that stay as steady would raise this to high confidence.}}",
+  "@whyRangeNextHigh": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "whyRangeHighNeedsSteady": "High confidence needs cycles that vary by {limit} or less.",
+  "@whyRangeHighNeedsSteady": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "whyRangeWindowShown": "The fertile window is counted back from the middle of this range, so it moves when the range moves.",
+  "whyRangeWindowIrregular": "No fertile window is named because your cycles vary too much to count back from one date.",
+  "whyRangeWindowLearning": "No fertile window is named yet: femio needs at least two cycles from your log to count back from.",
+  "whyRangeWindowOutside": "No fertile window is named because your cycle length is outside {min} to {max} days, where counting back from one date is not reliable.",
+  "@whyRangeWindowOutside": {
+    "description": "MR-08: min and max are fertility.dart regularCycleMin/Max.",
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "dayExplainLink": "Explain this day",
+  "@dayExplainLink": {
+    "description": "R10.13: opens the day explainer (long-press a day, or tap a future day)."
+  },
+  "dayFactBleed": "You logged bleeding on this day.",
+  "dayFactSpotting": "You logged spotting on this day.",
+  "dayFactLogged": "You logged symptoms or mood on this day.",
+  "dayFactNextPeriod": "This day is inside the range when your next period may start: {range}.",
+  "@dayFactNextPeriod": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "dayFactLaterPeriod": "This day is inside the range for a later period: {range}. The further ahead, the less certain.",
+  "@dayFactLaterPeriod": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "dayFactFertile": "This day is inside your estimated fertile window: {range}.",
+  "@dayFactFertile": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "dayFactOvulation": "femio estimates ovulation around this day, counted back from your next period. Ovulation tests and waking temperature can help you tell whether you ovulated.",
+  "@dayFactOvulation": {
+    "description": "MR-07 estimate; the second sentence mirrors noConfidentWindowBody."
+  },
+  "dayFactNothingFuture": "Nothing is estimated for this day.",
+  "dayFactNothingPast": "Nothing is logged for this day. femio does not draw estimates on days already past.",
+  "dayLogAction": "Log this day",
+  "predictionMoved": "Next period now around {after}. It was {before}.",
+  "@predictionMoved": {
+    "description": "R10.13 / U17: shown after a logged period moves the estimate. Ranges only.",
+    "placeholders": {
+      "after": {
+        "type": "String"
+      },
+      "before": {
+        "type": "String"
+      }
+    }
+  },
+  "predictionNew": "Next period around {after}.",
+  "@predictionNew": {
+    "placeholders": {
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "predictionWhy": "Why?",
+  "visitWorryTitle": "What do you want to raise at this visit?",
+  "@visitWorryTitle": {
+    "description": "R10.2: she writes what she wants to raise; the rules suggest reviewed questions."
+  },
+  "visitWorryHint": "In your own words, for example: my period pain is getting worse",
+  "visitWorryFind": "Find questions",
+  "visitWorrySuggested": "Questions that fit what you wrote",
+  "visitWorryNone": "No question in femio's list fits this yet. Your own words will be added as you wrote them.",
+  "visitWorryOwnWords": "Add your own words as well",
+  "visitWorryAdd": "Add to your visit",
+  "visitWorryAddedTo": "Added to your questions for {date}.",
+  "@visitWorryAddedTo": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "visitWorryAddedNext": "Added to your questions for your next visit.",
+  "visitYourQuestions": "Your questions",
+  "visitInMyWords": "In my words: {text}",
+  "@visitInMyWords": {
+    "description": "First person: the pack is the page she hands over.",
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "visitRemoveQuestion": "Remove this question",
+  "visitSecondLanguage": "Add the page in a second language for the clinic",
+  "visitNoSecondLanguage": "None",
+  "visitShare": "Share",
+  "visitMadeOn": "Made on {date} from what I logged in femio. It is my own record, for us to discuss.",
+  "@visitMadeOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "askVisitPack": "Prepare a visit pack",
+  "@askVisitPack": {
+    "description": "R8.27: on the not-covered card, opens the visit summary with her question as the worry."
+  },
+  "tipWhyAction": "Why am I seeing this?",
+  "@tipWhyAction": {
+    "description": "R10.3 / U12: opens the reasons a tip was chosen, read from her own record."
+  },
+  "tipWhyTitle": "Why this tip",
+  "tipWhyStage": "{stage, select, period{You are tracking your periods.} ttc{You are trying to conceive.} pregnant{You are pregnant.} postpartum{You have recorded your baby's birth.} menopause{You are tracking perimenopause or menopause.} other{You chose this stage.}}",
+  "@tipWhyStage": {
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "tipWhyTerm": "You logged \"{term}\" on {days} in the last {window}.",
+  "@tipWhyTerm": {
+    "description": "term is the log label; days and window are daysValue phrases.",
+    "placeholders": {
+      "term": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      },
+      "window": {
+        "type": "String"
+      }
+    }
+  },
+  "tipWhyPregnancyWeek": "You are {week} weeks pregnant, counted from your due date.",
+  "@tipWhyPregnancyWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "tipWhyPostpartumWeeks": "{count, plural, =0{Your baby was born less than a week ago.} =1{Your baby was born 1 week ago.} other{Your baby was born {count} weeks ago.}}",
+  "@tipWhyPostpartumWeeks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tipWhyTryingFor": "How long you have been trying: {label}.",
+  "@tipWhyTryingFor": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "tipWhyIrregular": "Your cycles are marked as irregular.",
+  "tipWhyRegular": "Your cycles are not marked as irregular.",
+  "tipWhyAge": "You are {age} or older this year.",
+  "@tipWhyAge": {
+    "placeholders": {
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+  "tipWhyFootnote": "These facts were read on your phone, from your own record. They are the only reasons this tip was chosen.",
+  "aiLedgerTitle": "What the AI did",
+  "@aiLedgerTitle": {
+    "description": "R10.3 / U34: the on-phone list of every model call."
+  },
+  "aiLedgerSub": "Each time femio used a model, kept on this phone",
+  "aiLedgerIntro": "Each time femio used a model, it is listed here, newest first. For Cloud boost, the exact text that was sent is kept as your receipt. This list stays on this phone: it is not in your backup, and \"Delete everything\" removes it.",
+  "aiLedgerEmpty": "femio has not used a model yet.",
+  "aiLedgerOnPhone": "On this phone (Gemini Nano)",
+  "aiLedgerInCloud": "Sent with Cloud boost",
+  "aiLedgerNoReply": "No answer came back in time, so femio used its rules.",
+  "aiLedgerSent": "Exactly what was sent",
+  "aiLedgerClear": "Clear this list",
+  "aiLedgerClearConfirm": "Clear this list? Your record is not changed.",
+  "signsTitle": "Signs you logged this cycle",
+  "signsValueOn": "{value}, {date}",
+  "@signsValueOn": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "signsTempCount": "{count, plural, =1{1 reading this cycle} other{{count} readings this cycle}}",
+  "@signsTempCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "signsStripLine": "An ovulation test strip shows a hormone surge, not proof that you ovulated. A rise in your waking temperature afterwards is a better sign.",
+  "signsNote": "Each sign is shown as you logged it. femio does not say whether or when you ovulated; that is a conversation for you and your clinician.",
+  "sayItChipWithSection": "{section}: {value}",
+  "@sayItChipWithSection": {
+    "description": "A Say it chip for a period flow or a test result, so \"Light\" or \"High\" says what it is.",
+    "placeholders": {
+      "section": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "navAdd": "Add",
+  "@navAdd": {
+    "description": "Short label under the + button in the middle of the bottom navigation bar."
+  },
+  "addSheetTitle": "Add to today",
+  "@addSheetTitle": {
+    "description": "Title of the sheet the + button opens: log anything or ask femio."
+  },
+  "addSayItPrompt": "Tell femio anything, like “cramps since this morning”",
+  "@addSayItPrompt": {
+    "description": "Tappable prompt that opens Say it (free-text logging) from the + sheet."
+  },
+  "addMoreToLog": "Symptoms, discharge, tests and more",
+  "@addMoreToLog": {
+    "description": "Row in the + sheet that opens the full Log for today."
+  },
+  "addAsk": "Ask femio",
+  "@addAsk": {
+    "description": "Short button in the + sheet that opens Ask femio (questions answered from trusted sources)."
+  },
+  "addVisit": "For my visit",
+  "@addVisit": {
+    "description": "Short button in the + sheet that opens the questions-for-a-visit summary."
+  },
+  "addLogWithFemio": "Log with femio",
+  "@addLogWithFemio": {
+    "description": "Button in the + sheet: log your day by saying it in your words (Say it)."
+  },
+  "addAskSub": "Ask a question, answered from trusted sources",
+  "@addAskSub": {
+    "description": "One-line hint under the Ask femio choice in the + sheet."
+  },
+  "addLogSub": "Say how you feel, in your own words",
+  "@addLogSub": {
+    "description": "One-line hint under the Log with femio choice in the + sheet."
+  },
+  "askSaveTitle": "Save this to your record?",
+  "@askSaveTitle": {
+    "description": "Heading of the prompt under an Ask femio answer offering to save to her record."
+  },
+  "askSaveIntro": "Nothing is saved unless you tick it and tap Save.",
+  "@askSaveIntro": {
+    "description": "Reassurance under the save prompt: nothing is written until she taps Save."
+  },
+  "askSaveTerms": "Add what you mentioned to today’s log",
+  "@askSaveTerms": {
+    "description": "Checkbox: add the symptoms she named in her question to today's log."
+  },
+  "askSaveNote": "Keep this question and answer for my next visit",
+  "@askSaveNote": {
+    "description": "Checkbox: keep the question and answer as a note for her next visit."
+  },
+  "askSaveNoteSub": "It goes into your visit questions, so it is in your visit handout.",
+  "@askSaveNoteSub": {
+    "description": "Explains where the saved note goes (her visit questions and handout)."
+  },
+  "askSaveAction": "Save",
+  "@askSaveAction": {
+    "description": "Button that saves what she ticked."
+  },
+  "askSaveNotNow": "Not now",
+  "@askSaveNotNow": {
+    "description": "Button that dismisses the save prompt without saving."
+  },
+  "askSaveDone": "Saved to your record.",
+  "@askSaveDone": {
+    "description": "Snackbar and confirmation after the save."
+  },
+  "askSaveNoteLine": "Asked femio: “{question}” Answer: {answer}",
+  "@askSaveNoteLine": {
+    "placeholders": {
+      "question": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "askSaveNoteLineNoAnswer": "Asked femio: “{question}” (no sourced answer yet)",
+  "@askSaveNoteLineNoAnswer": {
+    "placeholders": {
+      "question": {
+        "type": "String"
+      }
+    }
+  },
+  "recTitle": "My health record",
+  "@recTitle": {
+    "description": "Title of the screen that holds her own health file (visits, results, medicines, documents)."
+  },
+  "recIntro": "Your own health file, kept on this phone. Each entry shows the day it happened and the day you added it, exactly as you wrote it.",
+  "@recIntro": {
+    "description": "One-line explanation at the top of My health record."
+  },
+  "recAll": "All",
+  "@recAll": {
+    "description": "Filter chip showing every kind of record entry."
+  },
+  "recKindVisit": "Visit",
+  "@recKindVisit": {
+    "description": "Kind of record entry: a clinic or doctor visit."
+  },
+  "recKindLab": "Lab result",
+  "@recKindLab": {
+    "description": "Kind of record entry: a laboratory test result."
+  },
+  "recKindImaging": "Scan or imaging",
+  "@recKindImaging": {
+    "description": "Kind of record entry: ultrasound, X-ray, MRI and similar."
+  },
+  "recKindMedicine": "Medicine",
+  "@recKindMedicine": {
+    "description": "Kind of record entry: a medicine or prescription."
+  },
+  "recKindCondition": "Condition or history",
+  "@recKindCondition": {
+    "description": "Kind of record entry: a health condition or past history she wants to keep."
+  },
+  "recKindAllergy": "Allergy",
+  "@recKindAllergy": {
+    "description": "Kind of record entry: an allergy."
+  },
+  "recKindProcedure": "Procedure",
+  "@recKindProcedure": {
+    "description": "Kind of record entry: a surgery or procedure."
+  },
+  "recKindPregnancy": "Pregnancy",
+  "@recKindPregnancy": {
+    "description": "Kind of record entry: a past or current pregnancy."
+  },
+  "recKindDocument": "Document",
+  "@recKindDocument": {
+    "description": "Kind of record entry: a report or other document."
+  },
+  "recKindNote": "Note",
+  "@recKindNote": {
+    "description": "Kind of record entry: a free note."
+  },
+  "recEmptyHeading": "Nothing here yet",
+  "@recEmptyHeading": {
+    "description": "Heading when the health record is empty."
+  },
+  "recEmptyBody": "Add a visit, a lab result, a medicine or anything you want to keep. Entries stay on this phone and go into the backup file you save.",
+  "@recEmptyBody": {
+    "description": "Body when the health record is empty."
+  },
+  "recAdd": "Add an entry",
+  "@recAdd": {
+    "description": "Button and screen title for adding a record entry."
+  },
+  "recEdit": "Edit entry",
+  "@recEdit": {
+    "description": "Screen title when editing a record entry."
+  },
+  "recSave": "Save to my record",
+  "@recSave": {
+    "description": "Button that saves a record entry."
+  },
+  "recCancel": "Cancel",
+  "@recCancel": {
+    "description": "Cancel button in the record editor and delete dialog."
+  },
+  "recDelete": "Delete",
+  "@recDelete": {
+    "description": "Button that deletes a record entry."
+  },
+  "recDeleteTitle": "Delete this entry?",
+  "@recDeleteTitle": {
+    "description": "Title of the confirm dialog before deleting a record entry."
+  },
+  "recDeleteBody": "It is removed from this phone. A backup file you saved earlier still has it.",
+  "@recDeleteBody": {
+    "description": "Body of the delete confirm dialog."
+  },
+  "recFormKind": "Type",
+  "@recFormKind": {
+    "description": "Label above the kind chips in the record editor."
+  },
+  "recFormTitle": "Title",
+  "@recFormTitle": {
+    "description": "Label of the title field in the record editor."
+  },
+  "recFormTitleHint": "In your words, like “TSH” or “12-week scan”",
+  "@recFormTitleHint": {
+    "description": "Hint for the title field."
+  },
+  "recFormHappened": "Day it happened",
+  "@recFormHappened": {
+    "description": "Label of the date the entry happened (picked on a calendar)."
+  },
+  "recFormHappenedHint": "The date printed on the report, or the day of the visit.",
+  "@recFormHappenedHint": {
+    "description": "Hint under the happened-on date."
+  },
+  "recNeedTitle": "Add a title",
+  "@recNeedTitle": {
+    "description": "Error when the record entry has no title."
+  },
+  "recNeedDate": "Pick the day it happened",
+  "@recNeedDate": {
+    "description": "Error when the record entry has no happened-on date."
+  },
+  "recFieldValue": "Result",
+  "@recFieldValue": {
+    "description": "Record field: a lab value as written on the report."
+  },
+  "recFieldUnit": "Unit",
+  "@recFieldUnit": {
+    "description": "Record field: the unit as written on the report."
+  },
+  "recFieldPrintedRange": "Range printed on the report",
+  "@recFieldPrintedRange": {
+    "description": "Record field: the reference range exactly as printed on her own report."
+  },
+  "recFieldDose": "Dose as written",
+  "@recFieldDose": {
+    "description": "Record field: medicine dose as written on the prescription."
+  },
+  "recFieldFrequency": "How often",
+  "@recFieldFrequency": {
+    "description": "Record field: how often the medicine is taken, as written."
+  },
+  "recFieldStartedOn": "Started",
+  "@recFieldStartedOn": {
+    "description": "Record field: the day a medicine was started."
+  },
+  "recFieldEndedOn": "Ended",
+  "@recFieldEndedOn": {
+    "description": "Record field: the day a medicine was stopped."
+  },
+  "recFieldPrescriber": "Prescribed by",
+  "@recFieldPrescriber": {
+    "description": "Record field: who prescribed the medicine."
+  },
+  "recFieldPlace": "Where",
+  "@recFieldPlace": {
+    "description": "Record field: clinic, hospital or doctor."
+  },
+  "recFieldDetails": "Details",
+  "@recFieldDetails": {
+    "description": "Record field: free details."
+  },
+  "recRowAdded": "Added {date}",
+  "@recRowAdded": {
+    "description": "Line on a record row: the day the entry was added to femio.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "recEdited": "Edited",
+  "@recEdited": {
+    "description": "Mark on a record row that was changed after it was added."
+  },
+  "recSourceTyped": "Typed",
+  "@recSourceTyped": {
+    "description": "Record entry source: typed by her."
+  },
+  "recSourceScanned": "Scanned",
+  "@recSourceScanned": {
+    "description": "Record entry source: scanned from a document."
+  },
+  "recSourceAsk": "From Ask femio",
+  "@recSourceAsk": {
+    "description": "Record entry source: confirmed from an Ask femio draft."
+  },
+  "recSourceSayIt": "From Say it",
+  "@recSourceSayIt": {
+    "description": "Record entry source: confirmed from a Say it draft."
+  },
+  "recSourceAfterVisit": "From your notes after a visit",
+  "@recSourceAfterVisit": {
+    "description": "Where an entry came from: the after-visit screen (ADR-087)."
+  },
+  "scanUseName": "Read a report with AI",
+  "@scanUseName": {
+    "description": "Name of the AI use and the + sheet chip that reads a lab report or prescription on the phone (ADR-087)."
+  },
+  "scanReadWithAi": "Read with AI",
+  "@scanReadWithAi": {
+    "description": "Document viewer button: Gemini Nano reads this document on the phone."
+  },
+  "scanTitle": "Check what the AI read",
+  "@scanTitle": {
+    "description": "Title of the draft screen after the AI read a document."
+  },
+  "scanReading": "The AI on this phone is reading your document. This can take up to a minute.",
+  "@scanReading": {
+    "description": "Shown while Gemini Nano reads the pages."
+  },
+  "scanIntro": "Check each line against your report. Untick or edit anything that is wrong. Nothing is saved until you tap Save.",
+  "@scanIntro": {
+    "description": "Above the draft lines."
+  },
+  "scanNothing": "The AI found no results or medicines on this document. It is saved in My documents, and you can add results by hand.",
+  "@scanNothing": {
+    "description": "The AI read the document but found nothing to record."
+  },
+  "scanFailed": "The AI could not read this document on this phone. It is saved in My documents, and you can add results by hand.",
+  "@scanFailed": {
+    "description": "The on-phone model gave no usable answer."
+  },
+  "scanDateLabel": "Date on the report",
+  "@scanDateLabel": {
+    "description": "Row for the report's date; every saved entry gets it."
+  },
+  "scanDateMissing": "Tap to pick the date printed on the report",
+  "@scanDateMissing": {
+    "description": "Shown when the AI found no date; saving needs one (never guessed)."
+  },
+  "scanSaved": "{count, plural, =1{1 entry saved to your record} other{{count} entries saved to your record}}",
+  "@scanSaved": {
+    "description": "Snackbar after saving the checked lines.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scanPrivateNote": "The AI ran on this phone. Your document never left it.",
+  "@scanPrivateNote": {
+    "description": "Privacy line on the draft screen (ONLY_ON_DEVICE)."
+  },
+  "scanNoAiTitle": "This phone can't read reports with AI",
+  "@scanNoAiTitle": {
+    "description": "Dialog title on a phone without Gemini Nano."
+  },
+  "scanNoAiBody": "Reading a report needs the AI built into some phones (Gemini Nano), and this phone doesn't have it or hasn't downloaded it. You can still attach the report and type the results.",
+  "@scanNoAiBody": {
+    "description": "Why the AI cannot read reports here, and what she can do."
+  },
+  "scanAttachInstead": "Attach a report",
+  "@scanAttachInstead": {
+    "description": "Button: open a lab result entry to attach the report by hand."
+  },
+  "draftEdit": "Edit this line",
+  "@draftEdit": {
+    "description": "Pencil button and dialog title for one draft line."
+  },
+  "draftResultsHeading": "Results",
+  "@draftResultsHeading": {
+    "description": "Heading over draft lab results."
+  },
+  "draftMedicinesHeading": "Medicines",
+  "@draftMedicinesHeading": {
+    "description": "Heading over draft medicines."
+  },
+  "draftLabWithRange": "{value} · range on the report: {range}",
+  "@draftLabWithRange": {
+    "description": "A draft result's value and the range printed on her report, never judged.",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "draftFieldName": "Name",
+  "@draftFieldName": {
+    "description": "Edit dialog field."
+  },
+  "draftFieldValue": "Value",
+  "@draftFieldValue": {
+    "description": "Edit dialog field."
+  },
+  "draftFieldUnit": "Unit",
+  "@draftFieldUnit": {
+    "description": "Edit dialog field."
+  },
+  "draftFieldRange": "Range printed on the report",
+  "@draftFieldRange": {
+    "description": "Edit dialog field."
+  },
+  "draftFieldDose": "Dose",
+  "@draftFieldDose": {
+    "description": "Edit dialog field."
+  },
+  "draftFieldFrequency": "How often",
+  "@draftFieldFrequency": {
+    "description": "Edit dialog field."
+  },
+  "afterVisitTitle": "After a visit",
+  "@afterVisitTitle": {
+    "description": "Title of the after-visit screen and its button in the + sheet (ADR-087)."
+  },
+  "afterVisitHint": "Say or type what the doctor told you: medicines, tests, the next visit. femio keeps your words as a visit note.",
+  "@afterVisitHint": {
+    "description": "Intro on the after-visit screen."
+  },
+  "afterVisitExample": "For example: start folic acid 5 mg once a day, repeat TSH in six weeks, next visit on 10 January.",
+  "@afterVisitExample": {
+    "description": "Hint text in the empty field."
+  },
+  "afterVisitRead": "Make a draft",
+  "@afterVisitRead": {
+    "description": "Button: read her words into a draft (on the phone; without AI, keeps them as a note)."
+  },
+  "afterVisitReading": "Reading on this phone…",
+  "@afterVisitReading": {
+    "description": "Button label while Gemini Nano reads her words."
+  },
+  "afterVisitCheck": "Check the draft. Untick or edit anything that is wrong. Your words are saved as the visit note.",
+  "@afterVisitCheck": {
+    "description": "Above the after-visit draft."
+  },
+  "afterVisitNothing": "The AI found nothing to add as an entry. Your words will be saved as the visit note.",
+  "@afterVisitNothing": {
+    "description": "The model found nothing to draft."
+  },
+  "afterVisitNoAi": "The AI isn't available on this phone, so your words will be saved as a visit note you can edit later.",
+  "@afterVisitNoAi": {
+    "description": "No Gemini Nano, AI off, or no usable answer."
+  },
+  "afterVisitNoteHeading": "In short",
+  "@afterVisitNoteHeading": {
+    "description": "Heading over the model's one-sentence summary of her words."
+  },
+  "afterVisitNext": "Add the next visit on {date}",
+  "@afterVisitNext": {
+    "description": "Tick to save the next visit she mentioned to Appointments.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "afterVisitNextNote": "Saved at 09:00 in Appointments; change the time there.",
+  "@afterVisitNextNote": {
+    "description": "Under the next-visit tick."
+  },
+  "afterVisitNextType": "Next visit",
+  "@afterVisitNextType": {
+    "description": "The appointment's type when saved from her after-visit words."
+  },
+  "afterVisitEntryTitle": "Doctor visit",
+  "@afterVisitEntryTitle": {
+    "description": "Title of the visit entry the after-visit screen saves."
+  },
+  "afterVisitSaved": "Saved to your record.",
+  "@afterVisitSaved": {
+    "description": "Snackbar after saving."
+  },
+  "afterVisitPrivate": "Your words stay on this phone.",
+  "@afterVisitPrivate": {
+    "description": "Privacy line on the after-visit screen."
+  },
+  "aiHelpsScan": "Reads a lab report or prescription you choose and fills in the results and medicines for you to check, so you don't have to type them. Without it, the report is saved and you type the results.",
+  "@aiHelpsScan": {
+    "description": "What the AI does for her in Read a report (owner 2026-11-27 plain-words rule)."
+  },
+  "aiHelpsAfterVisit": "Turns what you say after a visit into draft medicines, results and the next visit for you to check. Without it, your words are saved as a visit note.",
+  "@aiHelpsAfterVisit": {
+    "description": "What the AI does for her after a visit."
+  },
+  "aiSeesDocument": "One page of the document you chose, as a picture",
+  "@aiSeesDocument": {
+    "description": "What the AI can see: input of Read a report."
+  },
+  "aiSeesVisitWords": "The words you typed or said about your visit",
+  "@aiSeesVisitWords": {
+    "description": "What the AI can see: input of After a visit."
+  },
+  "translateTitle": "Translate for the AI on this phone",
+  "@translateTitle": {
+    "description": "Assistant settings: title of the on-device translation row (ADR-087)."
+  },
+  "translateNotReady": "Gemini Nano works best in English. Download your language file (about 30 MB) and femio translates your question and the answer on this phone. Your words are not sent.",
+  "@translateNotReady": {
+    "description": "Translation row when the language file is not on the phone."
+  },
+  "translateReady": "On. Your question and the answer are translated on this phone.",
+  "@translateReady": {
+    "description": "Translation row when the language file is on the phone."
+  },
+  "translateDownloading": "Downloading the language file…",
+  "@translateDownloading": {
+    "description": "Translation row while the language file downloads."
+  },
+  "translateFailed": "The download did not finish. Check your connection and try again.",
+  "@translateFailed": {
+    "description": "Translation row after a failed download."
+  },
+  "translateDownload": "Download",
+  "@translateDownload": {
+    "description": "Button: download the language file."
+  },
+  "translateRemove": "Remove",
+  "@translateRemove": {
+    "description": "Button: delete the language file from the phone."
+  },
+  "askAnswerTranslated": "Gemini Nano wrote this in English and your phone translated it. A machine translation can miss nuance; the sources below are the reference.",
+  "@askAnswerTranslated": {
+    "description": "Under an Ask answer that was translated on the phone."
+  },
+  "recSourceImported": "Imported",
+  "@recSourceImported": {
+    "description": "Record entry source: imported from a file."
+  },
+  "recNoVerdictNote": "femio keeps and shows your entries as written. It never says whether a result is normal: that is for you and your clinician.",
+  "@recNoVerdictNote": {
+    "description": "Note under the record list and editor (no interpretation, product rule 1)."
+  },
+  "addRecord": "My health record",
+  "@addRecord": {
+    "description": "Row in the + sheet that opens My health record."
+  },
+  "addRecordSub": "Visits, results, medicines and documents",
+  "addResultHeading": "Add a result or report",
+  "@addResultHeading": {
+    "description": "Heading in the + sheet above lab result, scan and document chips."
+  },
+  "addResultHint": "Take a photo or choose a file: lab results, scans, reports. It stays on this phone.",
+  "@addResultHint": {
+    "description": "Hint under the result chips in the + sheet."
+  },
+  "addBrowseGuides": "Browse the guides",
+  "@addBrowseGuides": {
+    "description": "+ sheet row that opens the Learn tab."
+  },
+  "@addRecordSub": {
+    "description": "Subtitle of the My health record row in the + sheet."
+  },
+  "logNoteSection": "Note",
+  "@logNoteSection": {
+    "description": "Heading of the free-text note section on the Log screen."
+  },
+  "logNoteHint": "Anything you want to remember about this day",
+  "@logNoteHint": {
+    "description": "Placeholder inside the empty note field on the Log screen."
+  },
+  "logNoteSaved": "Saved on this phone with the rest of your record.",
+  "@logNoteSaved": {
+    "description": "Reassurance under the note field: the note is stored on the phone only."
+  },
+  "csvColumnDate": "Date",
+  "@csvColumnDate": {
+    "description": "First column header of the spreadsheet export: the day of the log."
+  },
+  "csvColumnOther": "Other",
+  "@csvColumnOther": {
+    "description": "Spreadsheet column header for log terms that are not mood, symptom or discharge (for example intercourse)."
+  },
+  "exportCsv": "Export as spreadsheet (CSV)",
+  "@exportCsv": {
+    "description": "Settings row that saves her logs as a spreadsheet (CSV) file."
+  },
+  "csvNotEncrypted": "Unlike the backup, this file is not encrypted, so keep it somewhere private.",
+  "@csvNotEncrypted": {
+    "description": "One-sentence warning under the CSV export row: unlike the sealed backup the spreadsheet has no passphrase."
+  },
+  "csvSaved": "Spreadsheet saved.",
+  "@csvSaved": {
+    "description": "Snackbar after the spreadsheet file was saved."
+  },
+  "csvNothingToExport": "Nothing logged yet, so there is nothing to export.",
+  "@csvNothingToExport": {
+    "description": "Snackbar when she taps the CSV export but has logged no day yet."
+  },
+  "widgetNeutralLine": "Open femio",
+  "@widgetNeutralLine": {
+    "description": "The neutral line on the home-screen widget, shown until she turns details on. No health word. The wordmark femio stays Latin."
+  },
+  "widgetWeek": "Week {weeks}",
+  "@widgetWeek": {
+    "description": "Home-screen widget line in pregnancy, when she turned details on. {weeks} is the completed weeks of pregnancy.",
+    "placeholders": {
+      "weeks": {
+        "type": "int"
+      }
+    }
+  },
+  "widgetNextPeriod": "Next period {range}",
+  "@widgetNextPeriod": {
+    "description": "Home-screen widget line: the next period as a range (never one date). {range} is like \"Nov 16 – Nov 20\".",
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsWidgetDetails": "Show details on the home-screen widget",
+  "@settingsWidgetDetails": {
+    "description": "Settings switch title: the home-screen widget shows the pregnancy week or the next-period range instead of only the wordmark. Off by default."
+  },
+  "settingsWidgetDetailsNote": "Anyone who sees your phone will see them. Until you turn this on, the widget shows only femio.",
+  "@settingsWidgetDetailsNote": {
+    "description": "One sentence under the widget switch: anyone who sees her phone will see the details. Says the widget is neutral until she turns it on."
+  },
+  "recDocsHeading": "Documents and photos",
+  "@recDocsHeading": {
+    "description": "Heading of the documents part of a record entry's editor."
+  },
+  "recDocsAddFile": "Add a file",
+  "@recDocsAddFile": {
+    "description": "Button: pick a PDF or photo with the system file picker."
+  },
+  "recDocsTakePhoto": "Take a photo",
+  "@recDocsTakePhoto": {
+    "description": "Button: open the phone's camera app to photograph a report."
+  },
+  "recDocsFromMine": "From my documents",
+  "@recDocsFromMine": {
+    "description": "Button: attach a document she already added to another entry."
+  },
+  "recDocsNote": "A PDF or a photo, up to 10 MB each. Kept sealed on this phone with the rest of your record.",
+  "@recDocsNote": {
+    "description": "Small print under the document buttons."
+  },
+  "recDocsTooLarge": "This file is over 10 MB. Try a smaller copy, or a photo of the page.",
+  "@recDocsTooLarge": {
+    "description": "Snackbar when a picked file is over 10 MB."
+  },
+  "recDocsUnsupported": "femio can keep PDFs and photos (JPG, PNG or WebP).",
+  "@recDocsUnsupported": {
+    "description": "Snackbar when the picked file is not a PDF or a photo."
+  },
+  "recDocsPhotoName": "Photo {date}",
+  "@recDocsPhotoName": {
+    "description": "Default name of a camera photo; {date} is the date and time it was taken.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "recDocsLibrary": "My documents",
+  "@recDocsLibrary": {
+    "description": "Title of the screen listing all her documents."
+  },
+  "recDocsLibraryEmpty": "No documents yet. Add a PDF or a photo from any entry in your record.",
+  "@recDocsLibraryEmpty": {
+    "description": "Empty state of My documents."
+  },
+  "recDocsChoose": "Choose a document",
+  "@recDocsChoose": {
+    "description": "Title when choosing one of her documents to attach."
+  },
+  "recDocsCount": "{count, plural, =1{1 document} other{{count} documents}}",
+  "@recDocsCount": {
+    "description": "On a record row: how many documents are attached.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recDocRename": "Rename",
+  "@recDocRename": {
+    "description": "Menu item and dialog title: rename a document."
+  },
+  "recDocRenameLabel": "Name",
+  "@recDocRenameLabel": {
+    "description": "Label of the name field when renaming a document."
+  },
+  "recDocShare": "Share",
+  "@recDocShare": {
+    "description": "Tooltip: share this document through the system share sheet."
+  },
+  "recDocShareFailed": "The share sheet could not open.",
+  "@recDocShareFailed": {
+    "description": "Snackbar when the system share sheet could not open."
+  },
+  "recDocUnlink": "Remove from this entry",
+  "@recDocUnlink": {
+    "description": "Menu item: detach this document from the entry, keeping it in My documents."
+  },
+  "recDocDelete": "Delete document",
+  "@recDocDelete": {
+    "description": "Menu item: delete the document from femio."
+  },
+  "recDocDeleteTitle": "Delete this document?",
+  "@recDocDeleteTitle": {
+    "description": "Confirm dialog title before deleting a document."
+  },
+  "recDocDeleteBody": "It is removed from femio and from every entry it is attached to. This cannot be undone, except from a backup you saved before.",
+  "@recDocDeleteBody": {
+    "description": "Confirm dialog body before deleting a document."
+  },
+  "recDocUnreadable": "This document could not be opened.",
+  "@recDocUnreadable": {
+    "description": "When a document's file cannot be opened."
+  },
+  "recDocPdfUnreadable": "This PDF cannot be shown here. It may be protected by a password. You can still share it to open it in another app.",
+  "@recDocPdfUnreadable": {
+    "description": "When a PDF cannot be drawn on the phone (damaged or password-protected)."
+  },
+  "recDocSizeMb": "{size} MB",
+  "@recDocSizeMb": {
+    "description": "A document's size; {size} is a number such as 2.3.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "recDocPrivate": "Documents and photos you add stay on your phone, sealed like the rest of your record, and travel only inside the backup file you save.",
+  "@recDocPrivate": {
+    "description": "Privacy line under a document and in My documents (ADR-082 §6)."
+  },
+  "backupTooLarge": "Your documents come to more than 100 MB, more than one backup can carry. Delete some large ones in My documents, then save the backup again.",
+  "@backupTooLarge": {
+    "description": "Snackbar when her documents are over 100 MB together, too much for one backup."
+  },
+  "leaveShareHeading": "What you share or export",
+  "@leaveShareHeading": {
+    "description": "What can leave this phone: heading for things she shares herself."
+  },
+  "leaveShareBody": "When you share a document or your visit notes, they go only to the app you pick in the share sheet. If you copy your visit notes, your phone's clipboard holds them. A spreadsheet (CSV) you export goes where you choose to save it, which can be a cloud drive, and it is not encrypted. A report about an AI answer holds that answer and goes to the app you pick.",
+  "@leaveShareBody": {
+    "description": "What can leave this phone: sharing a document or the visit pack."
+  },
+  "recDocSizeKb": "{size} KB",
+  "@recDocSizeKb": {
+    "description": "A small document's size; {size} is a whole number of kilobytes.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "medTitle": "My medicines",
+  "@medTitle": {
+    "description": "Medicines (R11.6)."
+  },
+  "medIntro": "Your medicines as you wrote them, the times you take them, and what you marked. femio gives no dose advice and does not check interactions: ask your pharmacist or doctor.",
+  "@medIntro": {
+    "description": "Medicines (R11.6)."
+  },
+  "medAdd": "Add a medicine",
+  "@medAdd": {
+    "description": "Medicines (R11.6)."
+  },
+  "medEmptyHeading": "No medicines yet",
+  "@medEmptyHeading": {
+    "description": "Medicines (R11.6)."
+  },
+  "medEmptyBody": "Add one from a prescription or a box. You choose the times; femio can remind you.",
+  "@medEmptyBody": {
+    "description": "Medicines (R11.6)."
+  },
+  "medCurrent": "Taking now",
+  "@medCurrent": {
+    "description": "Medicines (R11.6)."
+  },
+  "medFinished": "Finished",
+  "@medFinished": {
+    "description": "Medicines (R11.6)."
+  },
+  "medToday": "Today",
+  "@medToday": {
+    "description": "Medicines (R11.6)."
+  },
+  "medAsNeeded": "When needed",
+  "@medAsNeeded": {
+    "description": "Medicines (R11.6)."
+  },
+  "medLogDose": "I took one",
+  "@medLogDose": {
+    "description": "Medicines (R11.6)."
+  },
+  "medTakenAt": "Taken {time}",
+  "@medTakenAt": {
+    "description": "Medicines (R11.6).",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "medTakenLater": "Taken {time}, later than planned",
+  "@medTakenLater": {
+    "description": "Medicines (R11.6).",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "medSkippedAt": "Not taken",
+  "@medSkippedAt": {
+    "description": "Medicines (R11.6)."
+  },
+  "medNotMarked": "Not marked",
+  "@medNotMarked": {
+    "description": "Medicines (R11.6)."
+  },
+  "medMarkTaken": "Taken now",
+  "@medMarkTaken": {
+    "description": "Medicines (R11.6)."
+  },
+  "medMarkTakenAt": "Taken at another time",
+  "@medMarkTakenAt": {
+    "description": "Medicines (R11.6)."
+  },
+  "medMarkSkipped": "Not taken",
+  "@medMarkSkipped": {
+    "description": "Medicines (R11.6)."
+  },
+  "medMarkClear": "Clear the mark",
+  "@medMarkClear": {
+    "description": "Medicines (R11.6)."
+  },
+  "medDoseTitle": "{name} at {time}",
+  "@medDoseTitle": {
+    "description": "Medicines (R11.6).",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "medTimes": "Times you take it",
+  "@medTimes": {
+    "description": "Medicines (R11.6)."
+  },
+  "medTimesNone": "No set times. You can still mark a dose when you take one.",
+  "@medTimesNone": {
+    "description": "Medicines (R11.6)."
+  },
+  "medAddTime": "Add a time",
+  "@medAddTime": {
+    "description": "Medicines (R11.6)."
+  },
+  "medRemoveTime": "Remove {time}",
+  "@medRemoveTime": {
+    "description": "Medicines (R11.6).",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "medRemind": "Remind me at these times",
+  "@medRemind": {
+    "description": "Medicines (R11.6)."
+  },
+  "medRemindNote": "A notification at each time, and one the day before your refill day. It says \"Open the app\" unless you write your own words below.",
+  "@medRemindNote": {
+    "description": "Medicines (R11.6)."
+  },
+  "medLabel": "Words on the reminder (optional)",
+  "@medLabel": {
+    "description": "Medicines (R11.6)."
+  },
+  "medLabelNote": "These words show on your notification. Keep them vague if others see your phone.",
+  "@medLabelNote": {
+    "description": "Medicines (R11.6)."
+  },
+  "medRefill": "Refill by",
+  "@medRefill": {
+    "description": "Medicines (R11.6)."
+  },
+  "medRefillNone": "Not set",
+  "@medRefillNone": {
+    "description": "Medicines (R11.6)."
+  },
+  "medRefillClear": "Clear the refill day",
+  "@medRefillClear": {
+    "description": "Medicines (R11.6)."
+  },
+  "medRefillSoon": "Refill by {date}",
+  "@medRefillSoon": {
+    "description": "Medicines (R11.6).",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "medHistory": "Last 14 days",
+  "@medHistory": {
+    "description": "Medicines (R11.6)."
+  },
+  "medHistoryEmpty": "Nothing marked yet.",
+  "@medHistoryEmpty": {
+    "description": "Medicines (R11.6)."
+  },
+  "medEdit": "Edit details",
+  "@medEdit": {
+    "description": "Medicines (R11.6)."
+  },
+  "medBlocked": "femio is not a way to avoid pregnancy, so it keeps no times, marks or reminders for this medicine. It stays in your record as you wrote it.",
+  "@medBlocked": {
+    "description": "Medicines (R11.6)."
+  },
+  "medSince": "Since {date}",
+  "@medSince": {
+    "description": "Medicines (R11.6).",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "medUntil": "Until {date}",
+  "@medUntil": {
+    "description": "Medicines (R11.6).",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "medEnded": "Ended {date}",
+  "@medEnded": {
+    "description": "Medicines (R11.6).",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "medNoAdviceNote": "femio keeps what you write. It gives no dose, catch-up or interaction advice: ask your pharmacist or doctor.",
+  "@medNoAdviceNote": {
+    "description": "Medicines (R11.6)."
+  },
+  "medTodayCount": "{count, plural, =0{All marked for today} =1{1 dose to mark today} other{{count} doses to mark today}}",
+  "@medTodayCount": {
+    "description": "Medicines (R11.6).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderMedicineNote": "At the times you set on each medicine, and the day before a refill.",
+  "@reminderMedicineNote": {
+    "description": "Medicines (R11.6)."
+  },
+  "patTitle": "Patterns",
+  "@patTitle": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patOpen": "See my patterns",
+  "@patOpen": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patIntro": "Counts from what you logged. femio shows how often, never what it means.",
+  "@patIntro": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patCycleLength": "Cycle length",
+  "@patCycleLength": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patNeedCycles": "{count, plural, =0{Cycle lengths appear after 2 full cycles. None is complete yet.} =1{Cycle lengths appear after 2 full cycles. 1 is complete so far.} other{Cycle lengths appear after 2 full cycles. {count} are complete so far.}}",
+  "@patNeedCycles": {
+    "description": "Patterns (R8.5, R10.4).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "patRange": "{count, plural, other{Your last {count} cycles: {shortest} to {longest} days}}",
+  "@patRange": {
+    "description": "Patterns (R8.5, R10.4).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "shortest": {
+        "type": "int"
+      },
+      "longest": {
+        "type": "int"
+      }
+    }
+  },
+  "patDays": "{count, plural, =1{1 day} other{{count} days}}",
+  "@patDays": {
+    "description": "Patterns (R8.5, R10.4).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "patVaries": "Your cycle lengths vary by more than 9 days, or one was shorter than 24 or longer than 38 days. That can be worth mentioning at your next visit.",
+  "@patVaries": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patVariesSource": "Usual limits: FIGO 2018.",
+  "@patVariesSource": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patNoticed": "What you logged most",
+  "@patNoticed": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patNeedLogged": "Counts appear after 3 full cycles with something logged in them.",
+  "@patNeedLogged": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patSeen": "{term} {phase}: {seen} of {cycles} cycles",
+  "@patSeen": {
+    "description": "Patterns (R8.5, R10.4).",
+    "placeholders": {
+      "term": {
+        "type": "String"
+      },
+      "phase": {
+        "type": "String"
+      },
+      "seen": {
+        "type": "int"
+      },
+      "cycles": {
+        "type": "int"
+      }
+    }
+  },
+  "patPhasePeriod": "during your period",
+  "@patPhasePeriod": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patPhaseBefore": "in the 5 days before your period",
+  "@patPhaseBefore": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patByPhase": "By phase",
+  "@patByPhase": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patPhasePeriodShort": "During period",
+  "@patPhasePeriodShort": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patPhaseBeforeShort": "5 days before",
+  "@patPhaseBeforeShort": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patOf": "{seen} of {cycles}",
+  "@patOf": {
+    "description": "Patterns (R8.5, R10.4).",
+    "placeholders": {
+      "seen": {
+        "type": "int"
+      },
+      "cycles": {
+        "type": "int"
+      }
+    }
+  },
+  "patEachCycle": "Each cycle",
+  "@patEachCycle": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patCycleFrom": "From {date}",
+  "@patCycleFrom": {
+    "description": "Patterns (R8.5, R10.4).",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "patDaysLogged": "Days logged: {count}",
+  "@patDaysLogged": {
+    "description": "Patterns (R8.5, R10.4).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "patOpkDays": "Ovulation test high or positive: {count}",
+  "@patOpkDays": {
+    "description": "Patterns (R8.5, R10.4).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "patTemps": "Temperatures: {count}",
+  "@patTemps": {
+    "description": "Patterns (R8.5, R10.4).",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "patRecent": "Last 90 days",
+  "@patRecent": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patEmpty": "Nothing logged yet. Patterns grow from your log.",
+  "@patEmpty": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "patNoVerdict": "These are counts of what you logged. They don't say what causes anything or whether something is wrong. Bring them to your clinician if they help.",
+  "@patNoVerdict": {
+    "description": "Patterns (R8.5, R10.4)."
+  },
+  "signsDaysTitle": "Signs by cycle day",
+  "@signsDaysTitle": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysOpen": "See by cycle day",
+  "@signsDaysOpen": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysCurrent": "This cycle, from {date}",
+  "@signsDaysCurrent": {
+    "description": "Signs by cycle day (R8.8).",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "signsDaysPast": "Cycle from {date}, {days}",
+  "@signsDaysPast": {
+    "description": "Signs by cycle day (R8.8).",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "signsDaysEarlier": "Earlier cycle",
+  "@signsDaysEarlier": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysLater": "Later cycle",
+  "@signsDaysLater": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysBleeding": "Bleeding",
+  "@signsDaysBleeding": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysLogged": "Logged",
+  "@signsDaysLogged": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysCycleDay": "Cycle day",
+  "@signsDaysCycleDay": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysDay": "Cycle day {day}, {date}",
+  "@signsDaysDay": {
+    "description": "Signs by cycle day (R8.8).",
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "signsDaysNothing": "Nothing logged this day.",
+  "@signsDaysNothing": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysHint": "Tap a day to see what you logged.",
+  "@signsDaysHint": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysEmpty": "Nothing logged in this cycle yet. Temperatures, ovulation tests and discharge you log show here day by day.",
+  "@signsDaysEmpty": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysNoCycle": "Log the first day of a period and your signs line up here by cycle day.",
+  "@signsDaysNoCycle": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "signsDaysFill": "A fuller mark is further along the list you chose from: negative to positive for tests, dry to egg white for discharge.",
+  "@signsDaysFill": {
+    "description": "Signs by cycle day (R8.8)."
+  },
+  "listSeparator": ", ",
+  "@listSeparator": {
+    "description": "Between words in a short list she chose (Arabic uses its own comma)."
+  },
+  "ppGuideEyebrow": "This week's recovery guide",
+  "@ppGuideEyebrow": {
+    "description": "After birth (R8.19)."
+  },
+  "ppRead": "Read the guide",
+  "@ppRead": {
+    "description": "After birth (R8.19)."
+  },
+  "ppMoodTitle": "How are you feeling today?",
+  "@ppMoodTitle": {
+    "description": "After birth (R8.19)."
+  },
+  "ppMoodNote": "Feeling weepy in the first two weeks is common and usually passes. Low mood, anxiety or numbness that lasts longer than two weeks is worth telling your clinician, and you can ask sooner.",
+  "ppMoodCrisis": "If you have thoughts of harming yourself or your baby, get help now.",
+  "@ppMoodNote": {
+    "description": "After birth (R8.19)."
+  },
+  "ppMoodGuide": "About mood after birth",
+  "@ppMoodGuide": {
+    "description": "After birth (R8.19)."
+  },
+  "ppPeriodBack": "Has your period come back?",
+  "@ppPeriodBack": {
+    "description": "After birth (R8.19)."
+  },
+  "ppPeriodBackBody": "femio does not guess when periods return. When yours comes back, tell femio the first day and your cycle ranges start again from it.",
+  "@ppPeriodBackBody": {
+    "description": "After birth (R8.19)."
+  },
+  "ppPeriodBackAction": "My period came back",
+  "@ppPeriodBackAction": {
+    "description": "After birth (R8.19)."
+  },
+  "ppPeriodBackPick": "First day of your period",
+  "@ppPeriodBackPick": {
+    "description": "After birth (R8.19)."
+  },
+  "ppNextGoal": "What should femio help with now?",
+  "@ppNextGoal": {
+    "description": "After birth (R8.19)."
+  },
+  "ppBleedingSection": "Bleeding after birth",
+  "@ppBleedingSection": {
+    "description": "After birth (R8.19)."
+  },
+  "ppBleedingNote": "This is the healing bleed after birth, not a period. femio keeps it out of your cycle ranges. Very heavy bleeding or large clots need care right away.",
+  "@ppBleedingNote": {
+    "description": "After birth (R8.19)."
+  },
+  "ppWarnMore": "See all warning signs after birth",
+  "@ppWarnMore": {
+    "description": "After birth (R8.19)."
+  },
+  "ppHadBaby": "I had my baby",
+  "@ppHadBaby": {
+    "description": "After birth (R8.19)."
+  },
+  "ppHadBabyNote": "femio keeps your pregnancy record and moves to the after-birth view.",
+  "@ppHadBabyNote": {
+    "description": "After birth (R8.19)."
+  },
+  "menoNextRange": "If another period comes, it may start around {range}.",
+  "@menoNextRange": {
+    "description": "Perimenopause and menopause (R8.20).",
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "menoRangeNote": "Cycles often change in the years before menopause, so this range is wide. Menopause is identified after 12 months without a period.",
+  "@menoRangeNote": {
+    "description": "Perimenopause and menopause (R8.20)."
+  },
+  "menoBleedHeading": "Bleeding after a year without periods",
+  "@menoBleedHeading": {
+    "description": "Perimenopause and menopause (R8.20)."
+  },
+  "menoBleedBody": "You logged bleeding after 12 months or more without a period. Bleeding after menopause should always be checked by a doctor, even if it happens once. Book an appointment soon.",
+  "@menoBleedBody": {
+    "description": "Perimenopause and menopause (R8.20)."
+  },
+  "menoBleedLogNote": "Bleeding after 12 months without a period should always be checked by a doctor, even once.",
+  "@menoBleedLogNote": {
+    "description": "Perimenopause and menopause (R8.20)."
+  },
+  "menoBleedMore": "About bleeding after menopause",
+  "@menoBleedMore": {
+    "description": "Perimenopause and menopause (R8.20)."
+  },
+  "patMonthly": "Days logged each month",
+  "@patMonthly": {
+    "description": "Perimenopause and menopause (R8.20)."
+  },
+  "visitMedicines": "Medicines I take now",
+  "@visitMedicines": {
+    "description": "Perimenopause and menopause (R8.20)."
+  },
+  "gapNoPeriodBody": "When your period starts, tap that day on the calendar to log it. femio then shows when the next ones may come.",
+  "@gapNoPeriodBody": {
+    "description": "Calendar/Today when no period start is logged (R14.7)."
+  },
+  "gapNeedLengthBody": "You chose “Not sure” for your cycle length, so femio has nothing to count from yet. Add your usual length, or log your next period and femio will learn it from your dates.",
+  "gapNeedAnotherBody": "You said your cycles vary, or the gaps you logged are too long to count as cycles. When your next period starts, log it and femio will show a range from your own dates.",
+  "gapPassedTitle": "The range femio showed has passed",
+  "gapPassedBody": "If your period has started, log it and femio will show the next ones. If it has not come and you could be pregnant, a pregnancy test can tell you.",
+  "absentTitle": "Your period hasn't come for a while",
+  "absentBody": "If you could be pregnant, a pregnancy test is the first step. If you have gone 3 months without a period, consider a check with a clinician. If your cycles were already irregular, guidance gives 6 months. Seek advice sooner if symptoms worry you or you feel unwell.",
+  "absentSource": "Source: ASRM, Current evaluation of amenorrhea (2024).",
+  "@gapPassedBody": {
+    "description": "Every predicted range has passed with no new start logged; MR-21 test line, never a count (R14.7)."
+  },
+  "gapAddLength": "Add my usual cycle length",
+  "gapSaveLength": "Save",
+  "upcomingPeriodsOnlyNextStated": "Only the next period is shown because you said your cycles are irregular.",
+  "calendarNextPeriodLink": "Next period: {range}",
+  "@calendarNextPeriodLink": {
+    "description": "Link under the month grid to the month holding the next predicted period (R14.7).",
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "aiChipNano": "Gemini Nano · on this phone",
+  "aiChipRules": "On this phone · femio's rules",
+  "aiChipOff": "AI off · rules and guides still work",
+  "aiChipCloud": "Cloud boost on",
+  "aiChipHint": "How femio's AI runs. Opens the assistant settings.",
+  "tipsOrderedNano": "Put in order by Gemini Nano on this phone, from your log. Each tip is a reviewed sentence with its source.",
+  "sayItCheckedNano": "Gemini Nano on this phone read your words too and found nothing more to add.",
+  "visitOrderedNano": "Put in order by Gemini Nano on this phone.",
+  "settingsStageTitle": "What femio helps with",
+  "settingsStageSub": "Change your stage, your due date or your cycle answers. Everything you logged stays.",
+  "saveFailedTitle": "Not saved on this phone",
+  "saveFailedBody": "Your last change could not be saved. Your earlier records are safe. Free some space on the phone, then try again.",
+  "saveFailedRetry": "Try again",
+  "stageNow": "Now: {stage}",
+  "@stageNow": {
+    "description": "Today, under the title: the life stage femio follows now.",
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "stageChange": "Change",
+  "stageEditAnswers": "Change my answers",
+  "@stageEditAnswers": {
+    "description": "Option in the pregnancy stage chooser that reopens the onboarding questions."
+  },
+  "@stageChange": {
+    "description": "Today: opens the stage questions with her answers filled in."
+  },
+  "stageAfterBirth": "After birth",
+  "@stageAfterBirth": {
+    "description": "Stage name after a recorded birth."
+  },
+  "stageWithBreastfeeding": "{stage} · breastfeeding",
+  "@stageWithBreastfeeding": {
+    "description": "Stage name with the breastfeeding layer.",
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "endedAction": "My pregnancy has ended",
+  "@endedAction": {
+    "description": "Pregnancy Today: the way out of pregnancy without a birth (MR-35)."
+  },
+  "endedTitle": "When did your pregnancy end?",
+  "@endedTitle": {
+    "description": "Sheet title above the calendar."
+  },
+  "endedNote": "femio will stop the week cards, the countdown and your reminders. Everything you logged stays on your phone.",
+  "@endedNote": {
+    "description": "Sheet note: what femio changes and keeps (MR-35)."
+  },
+  "endedCardTitle": "We're so sorry",
+  "@endedCardTitle": {
+    "description": "After-loss card heading."
+  },
+  "endedCardBody": "femio has stopped the week cards, the countdown and your log, period and appointment reminders, and kept everything you logged. You can turn reminders back on in Settings. When your period comes back, log its first day and your ranges start again from it. It may take a few months for periods to settle.",
+  "@endedCardBody": {
+    "description": "After-loss card body: what femio changed; the last sentence follows NHS Miscarriage (2026)."
+  },
+  "endedUrgentTitle": "Get help now if",
+  "@endedUrgentTitle": {
+    "description": "After-loss urgent card heading."
+  },
+  "endedUrgentBody": "the bleeding is heavy (soaking a pad soon after putting it on), you have severe pain in your tummy or shoulder, or you feel faint or dizzy.",
+  "@endedUrgentBody": {
+    "description": "After-loss urgent signs, from NHS Miscarriage (call 999 list)."
+  },
+  "endedSource": "Source: NHS, Miscarriage (2026).",
+  "@endedSource": {
+    "description": "Source line under the after-loss urgent signs."
+  },
+  "feedingTitle": "I'm breastfeeding",
+  "@feedingTitle": {
+    "description": "After-birth Today: the breastfeeding layer switch."
+  },
+  "feedingSub": "femio shows the breastfeeding guides here. Turn it off any time; nothing is deleted.",
+  "@feedingSub": {
+    "description": "Breastfeeding switch subtitle."
+  },
+  "feedingGuideFirst": "Breastfeeding: the first two weeks",
+  "@feedingGuideFirst": {
+    "description": "Link to the reviewed guide breastfeeding-first-two-weeks."
+  },
+  "feedingGuideHelp": "When breastfeeding is not working",
+  "@feedingGuideHelp": {
+    "description": "Link to the reviewed guide when-breastfeeding-is-not-working."
+  },
+  "chartTitle": "Charts",
+  "@chartTitle": {
+    "description": "Title of the Charts screen and the tooltip of its button on My record."
+  },
+  "chartIntro": "femio draws your own readings from your record, on the dates they happened. It never says what a number means; that is for you and your clinician.",
+  "@chartIntro": {
+    "description": "Charts screen: one sentence under the title. No verdicts (rule 1)."
+  },
+  "chartEmptyHeading": "No charts yet",
+  "@chartEmptyHeading": {
+    "description": "Charts screen when no series has two readings yet: heading."
+  },
+  "chartEmptyBody": "A chart appears once you have saved at least two readings of the same thing in the same unit, such as blood pressure, glucose or a lab test. Add them from My record.",
+  "@chartEmptyBody": {
+    "description": "Charts screen when no series has two readings yet: body."
+  },
+  "chartNote": "Units are shown exactly as you entered them and are never converted. Tap a reading to correct it.",
+  "@chartNote": {
+    "description": "Charts screen footer: units are never converted; readings can be corrected."
+  },
+  "chartKindBloodPressure": "Blood pressure",
+  "@chartKindBloodPressure": {
+    "description": "Name of the blood-pressure kind of record entry and of its chart."
+  },
+  "chartKindGlucose": "Glucose",
+  "@chartKindGlucose": {
+    "description": "Name of the glucose kind of record entry and of its chart."
+  },
+  "chartFieldSystolic": "Top number (systolic)",
+  "@chartFieldSystolic": {
+    "description": "Blood-pressure field label: the top number."
+  },
+  "chartFieldDiastolic": "Bottom number (diastolic)",
+  "@chartFieldDiastolic": {
+    "description": "Blood-pressure field label: the bottom number."
+  },
+  "chartFieldPulse": "Pulse, beats per minute (optional)",
+  "@chartFieldPulse": {
+    "description": "Blood-pressure field label: pulse, optional."
+  },
+  "chartFieldContext": "When you measured",
+  "@chartFieldContext": {
+    "description": "Glucose field label: when the reading was taken."
+  },
+  "chartContextFasting": "Fasting",
+  "@chartContextFasting": {
+    "description": "Glucose context: measured fasting."
+  },
+  "chartContextAfterMeal": "After a meal",
+  "@chartContextAfterMeal": {
+    "description": "Glucose context: measured after a meal."
+  },
+  "chartContextOther": "Other time",
+  "@chartContextOther": {
+    "description": "Glucose context: measured at another time."
+  },
+  "chartNeedNumber": "Enter a number.",
+  "@chartNeedNumber": {
+    "description": "Error under a reading field that is empty or not a number."
+  },
+  "chartNeedUnit": "Choose the unit your meter shows.",
+  "@chartNeedUnit": {
+    "description": "Error under the glucose unit when none is chosen."
+  },
+  "chartBpLegend": "Filled dots: top number. Rings: bottom number.",
+  "@chartBpLegend": {
+    "description": "Blood-pressure chart legend: filled dots and rings."
+  },
+  "chartBandNote": "The light band is the range printed on your lab report.",
+  "@chartBandNote": {
+    "description": "Chart caption when the light band is shown: it is only the range printed on her own report."
+  },
+  "chartReadingsCount": "{count, plural, =1{1 reading} other{{count} readings}}",
+  "@chartReadingsCount": {
+    "description": "How many readings a series has.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chartSemantics": "{title}: {count, plural, =1{1 reading} other{{count} readings}}, from {from} to {to}",
+  "@chartSemantics": {
+    "description": "Screen-reader label for a chart: its title, number of readings and first and last day.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "medMonthHeading": "Month view",
+  "@medMonthHeading": {
+    "description": "Heading of the month grid on a medicine page."
+  },
+  "medMonthPrevious": "Previous month",
+  "@medMonthPrevious": {
+    "description": "Tooltip of the previous-month arrow."
+  },
+  "medMonthNext": "Next month",
+  "@medMonthNext": {
+    "description": "Tooltip of the next-month arrow."
+  },
+  "medMonthTaken": "Taken",
+  "@medMonthTaken": {
+    "description": "Month grid: every planned dose of the day is marked taken."
+  },
+  "medMonthPartly": "Some taken",
+  "@medMonthPartly": {
+    "description": "Month grid: some doses of the day are marked taken and some are not."
+  },
+  "medMonthNotTaken": "Not taken",
+  "@medMonthNotTaken": {
+    "description": "Month grid: the day is marked not taken."
+  },
+  "medMonthNotMarked": "Not marked",
+  "@medMonthNotMarked": {
+    "description": "Month grid: a dose was planned and nothing is marked."
+  },
+  "medMonthCellSemantics": "{day}: {status}",
+  "@medMonthCellSemantics": {
+    "description": "Screen-reader label of one day in the month grid: the date and what is marked.",
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "medMonthCount": "Every planned dose marked taken on {taken} of {planned, plural, =1{{planned} planned day} other{{planned} planned days}}.",
+  "@medMonthCount": {
+    "description": "Plain count under the month grid. A fact about her marks, never a score or praise.",
+    "placeholders": {
+      "taken": {
+        "type": "int"
+      },
+      "planned": {
+        "type": "int"
+      }
+    }
+  },
+  "medMonthCountNone": "No planned doses to count in this month yet.",
+  "@medMonthCountNone": {
+    "description": "Under the month grid when no dose was planned yet this month."
+  },
+  "medMonthCountAsNeeded": "{taken, plural, =0{You marked no doses this month.} =1{You marked a dose on 1 day this month.} other{You marked a dose on {taken} days this month.}}",
+  "@medMonthCountAsNeeded": {
+    "description": "Under the month grid for a medicine she takes when needed: days with a dose marked.",
+    "placeholders": {
+      "taken": {
+        "type": "int"
+      }
+    }
+  }
+}
