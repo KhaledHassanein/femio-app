@@ -1,13 +1,14 @@
 # History of this export
 
 This repository is a one-commit export of femio's private monorepo, made from commit
-`7c743ff` by `scripts/hackathon/export-public-app.mjs`. The table below is generated
+`b153d57` by `scripts/hackathon/export-public-app.mjs`. The table below is generated
 from that monorepo's `git log`: every non-merge commit that changed `apps/mobile` since the
-#BuildHybridAI submission period opened on 2026-11-11, newest first (87 commits).
+#BuildHybridAI submission period opened on 2026-11-11, newest first (88 commits).
 The app's first commit was `6471c12` on 2026-10-08; the full history is available on request.
 
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-28 | `b153d57` | feat(app): add-a-report in every assistant box, mic pack download, pregnancy week button (build 3) |
 | 2026-11-28 | `dcab22e` | feat(web): app tour shows the current Today and Calendar screens |
 | 2026-11-28 | `62d69df` | fix(app): appBuild follows build 2 |
 | 2026-11-28 | `6f802d3` | feat(app): ask for Gemini Nano 4 first; plain store screenshots in four languages |
