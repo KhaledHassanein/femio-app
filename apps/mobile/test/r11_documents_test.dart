@@ -57,6 +57,12 @@ Future<Uint8List> _reportPage(String heading) async {
 }
 
 class _FakeDevice implements DocumentSource {
+  @override
+  Future<List<PickedDocument>> pickFiles() async => [?await pickFile()];
+
+  @override
+  Future<List<PickedDocument>> pickFromGalleryMany() async => [?await pickFromGallery()];
+
   PickedDocument? nextFile;
   PickedDocument? nextPhoto;
   List<Uint8List> pages = const [];

@@ -8,7 +8,13 @@
 import 'dart:convert';
 
 import '../log_vocabulary.g.dart';
+import 'answer_check.dart';
 import 'log_phrases.dart';
+
+/// Her words with every run of two or more double quotes made one, so text she typed or
+/// pasted can never close the triple-quoted block it sits in and pose as an instruction
+/// (audit 4a, prompt injection).
+String quoteSafe(String text) => text.replaceAll(RegExp(r'"{2,}'), '"');
 
 /// Output budget for on-device calls; Google advises staying under 256 tokens.
 const onDeviceMaxOutputTokens = 200;
@@ -33,7 +39,7 @@ Only include what the note clearly says she has. Ignore anything she says she do
 Reply with JSON only, no other text, in this shape:
 {"terms": ["key"], "flow": null, "opk": null}
 
-Note: """$note"""''';
+Note: """${quoteSafe(note)}"""''';
 }
 
 /// What the model suggested for a note, before [mergeDrafts] keeps only known values.
@@ -92,7 +98,7 @@ Answer the health question using ONLY the numbered passages from trusted health 
 Passages:
 $numbered
 
-Question: """$question"""''';
+Question: """${quoteSafe(question)}"""''';
 }
 
 /// A model's answer with the passage numbers it cited (1-based). [translated] is true when
@@ -108,15 +114,53 @@ final _citation = RegExp(r'\[(\d{1,2})\]');
 
 /// Reads a reply to [answerPrompt] over [passageCount] passages. Returns null when the model
 /// said it is not covered, cited nothing, or cited a passage that does not exist: an answer that
-/// cannot show where it came from is not shown.
+/// cannot show where it came from is not shown. Also null when the answer breaks a product
+/// rule ([answerBreaksRules]: a verdict, a dose, birth control); she then sees the sources.
 CitedAnswer? parseAnswer(String reply, int passageCount) {
   final text = reply.trim();
   if (text.isEmpty || text.contains(notCoveredReply)) return null;
   final cited = {for (final m in _citation.allMatches(text)) int.parse(m.group(1)!)};
   if (cited.isEmpty || cited.any((n) => n < 1 || n > passageCount)) return null;
+  if (answerBreaksRules(text)) return null;
   final words = text.split(RegExp(r'\s+'));
   final cut = words.length > maxAnswerWords * 1.3 ? '${words.take((maxAnswerWords * 1.3).round()).join(' ')}…' : text;
   return CitedAnswer(cut, cited);
+}
+
+/// What a model must reply when a question is outside what femio's AI may answer from general
+/// knowledge: a diagnosis, a treatment or medicine, avoiding pregnancy, or not about health.
+const outOfScopeReply = 'OUT_OF_SCOPE';
+
+/// The most words an answer from general knowledge may have.
+const maxGeneralWords = 140;
+
+/// Instruction for a question femio's trusted sources do not cover (ADR-091, owner
+/// 2026-11-29): a short general wellness answer from the model's own knowledge, which femio
+/// shows labelled as not from its sources. Product rule 1 holds exactly as in [answerPrompt].
+String generalPrompt(String question, String languageCode) => '''
+femio's trusted health sources do not cover the question below. Give a short, general wellness answer from widely accepted health knowledge.
+- General education only. Never diagnose, never say what she has, never name a medicine, a dose or a treatment plan, never advise on avoiding pregnancy or on birth control.
+- If the question asks for any of those, or is not about health and wellbeing, reply exactly: $outOfScopeReply
+- Be honest when evidence is limited or mixed. Do not invent studies, numbers or sources.
+- If something could need care soon, say to contact a clinician or emergency services.
+- Answer in ${languageNames[languageCode] ?? 'English'}, in plain words, in at most $maxGeneralWords words. No headings.
+
+Question: """${quoteSafe(question)}"""''';
+
+/// True when [reply] is the model declining a [generalPrompt] question. A refusal is the model
+/// working, so it does not count towards the circuit breaker.
+bool generalRefused(String reply) => reply.contains(outOfScopeReply) || reply.contains(notCoveredReply);
+
+/// Reads a reply to [generalPrompt]. Null when the model declined ([generalRefused]), said
+/// nothing, or wrote something that breaks a product rule ([answerBreaksRules]); she then sees
+/// the "not covered" card. Citation-like numbers and markdown emphasis are removed (there are
+/// no sources to cite), and a long answer is cut.
+String? parseGeneral(String reply) {
+  final text = reply.replaceAll(_citation, '').replaceAll('**', '').replaceAll(RegExp(r'[ \t]{2,}'), ' ').trim();
+  if (text.isEmpty || generalRefused(text) || answerBreaksRules(text)) return null;
+  final words = text.split(RegExp(r'\s+'));
+  final limit = (maxGeneralWords * 1.3).round();
+  return words.length > limit ? '${words.take(limit).join(' ')}…' : text;
 }
 
 /// Instruction for putting reviewed tips in order for her. [facts] are plain English lines;
